@@ -101,3 +101,10 @@ python3 $REPO/extract_submission.py --predictions runs/official_latest50/predict
 
 Generation is deterministic (greedy); numeric differences on other GPUs or dtypes are possible.
 Model outputs are an experiment, not investment advice.
+
+## Export the report
+
+`paper/final_report.md` is the manuscript source. To regenerate the matching PDF
+with an installed Chrome/Chromium browser, run `python -m pip install markdown`
+and `python render_report.py`. Pass `--chrome /path/to/chrome` if the executable
+is not detected. Export uses a separate temporary browser profile.

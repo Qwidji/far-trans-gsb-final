@@ -136,14 +136,16 @@ scores below Latest buy on both sets. The submitted score is reproduced by the c
 
 **Choice on development data.** Both LLM variants were below the control on the development set; we
 submit the better one (50 candidates). Part of its advantage over the 20-candidate variant is mechanical:
-with 50 candidates more prompts overflow (58 vs 35 of 200) and fall back to Latest buy, the stronger
-ranking. Fewer fallbacks mean more users actually reranked, and a lower mean.
+with 50 candidates more prompts overflow (36 vs 4 of 200). Total fallbacks, including invalid
+generations, are 58 vs 35; each falls back to Latest buy, the stronger ranking. Fewer fallbacks mean
+more users actually reranked, and a lower mean.
 
 ### 4.2 What the model does when it reranks
 
 On the 319 official users with a valid output the mean change against the control is −0.029: 94 users
 improve, 132 get worse and 93 tie. The model rarely keeps the control's set of ten (13 of 319 users);
-on average 7.1 of its 10 picks are assets the user has bought before. It mostly reshuffles the user's own
+on average 8.1 of its 10 picks are assets the user has bought before, averaged over these 319 valid
+outputs. It mostly reshuffles the user's own
 history rather than bringing in new assets.
 
 ### 4.3 Candidate order versus dated history
@@ -167,8 +169,9 @@ under the recency order and −0.081 [−0.109, −0.054] under the shuffled ord
 Three findings follow. **First, the model does use the dated history**, but only when the candidate order
 does not already carry recency: with shuffled candidates, the dates recover a large part of the lost
 quality. **Second, when the recency order is shown, the dates add nothing we can detect**: the model's
-picks follow the order (54% from the first ten presented positions, against 18% after shuffling, close to
-the 20% expected if picks were spread evenly), and the history becomes redundant. **Third, the order
+picks follow the order (69.7% from the first ten presented positions among the 319 valid original-order
+outputs, against 18.2% among the 305 valid shuffled outputs, close to the 20% expected if picks were
+spread evenly), and the history becomes redundant. **Third, the order
 effect is robust but its size varies by permutation**: on the common cohort the three shuffles cost
 −0.056, −0.055 and −0.102 against the recency order. Neither cue lets the model beat the control: even its
 best cell (recency order, dates kept) stays 0.025 [0.011, 0.041] below Latest buy on the common cohort.
