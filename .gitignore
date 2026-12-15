@@ -1,2 +1,5 @@
 generation_cache/
 .DS_Store
+__pycache__/
+analysis/rendered/
+.env

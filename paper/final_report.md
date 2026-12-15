@@ -1,169 +1,167 @@
----
-title: "Does a Zero-Shot LLM Reranker Improve a Strong Recency Ranking? Evidence from FAR-Trans"
----
+# Does a Zero-Shot LLM Reranker Improve a Strong Recency Ranking? Evidence from FAR-Trans
 
-**Authors:** Bui Duc Trung, Aleksandr Ivanov · **Course:** LLM4Rec (GSB), final project, December 2026
-**Repository:** https://github.com/Qwidji/far-trans-gsb-final · **Commit:** `e7ca239` (update before submission)
-**AI review (PaperReview.ai, no target venue):** [PASTE TOKEN OR LINK]
+Bui Duc Trung and Aleksandr Ivanov
+
+LLM4Rec GSB Final Project, December 2026
+
+Repository: https://github.com/Qwidji/far-trans-gsb-final
+
+Experiment snapshot: 8b6b1b7f112b30113a178bc18e66b6a51993cd0c
+
 
 ## Abstract
 
-We study a large language model used as a *ranker* for financial asset recommendation on FAR-Trans.
-On the official 433-user benchmark, Latest buy, which re-recommends a user's most recently bought assets,
-is the strongest bundled method (nDCG@10 0.5017). We build a 50-asset candidate pool whose original top
-ten is exactly Latest buy and ask a zero-shot Qwen3-1.7B model to rerank it. The matched control is
-therefore also the strongest non-LLM baseline. The reranker scores 0.4801 (−0.022). On the 319 users with
-a valid model output it improves 94 users, worsens 132 and ties 93. When the same candidates are presented
-in a shuffled order, the score falls to 0.4364, and the share of the model's picks taken from the first ten
-presented positions drops from 54% to 18%. The model therefore relies mostly on the order in which
-candidates are shown rather than on the dated purchase history in its prompt. 114 of 433 outputs (26%)
-could not be used, mostly because the prompt exceeded the 8,192-token context. Under these conditions the
-tested reranker did not improve on Latest buy; we do not claim that LLMs cannot help this task.
+We evaluate a zero-shot Qwen3-1.7B reranker against the original order of the same 50-asset candidate pool. On the official FAR-Trans benchmark of 433 investors, Latest buy obtains nDCG@10 of 0.501732, while the LLM obtains 0.480132, an absolute decrease of 0.021601 (4.31%). Shuffling candidate presentation lowers the system score further to 0.436447. Among 280 users with valid outputs in both runs, the corresponding decrease is 0.066666. The submitted method uses fallback for 114 users, including 79 whose prompts exceed the fixed context limit. The result supports a narrow conclusion: this model and prompt do not improve on the matched recency control under this protocol. It does not show that LLMs are generally ineffective for recommendation.
 
-## 1 Introduction
+## 1 Introduction and research question
 
-FAR-Trans customers buy the same assets repeatedly, so simple recency rules are hard to beat: on the
-official benchmark Latest buy (0.5017) is more than twice as strong as Popularity (0.2164) or content-based
-filtering (0.1919). An LLM reranker can only reorder what retrieval gives it, so if the course LLMRank
-adaptation is fed CBF candidates it starts from a weak pool. In our earlier development study (HW3) moving
-the reranker to a recency pool raised its score, but a shuffle ablation suggested that the gain came from
-the presented order rather than from the model's reasoning.
+Financial asset recommendation can predict what an investor will buy, using past transactions and available asset information. Such predictions do not establish investment suitability or returns. FAR-Trans supplies the transaction and metadata records for an offline evaluation (Sanz-Cruzado et al., 2024).
 
-**Research question.** *When a zero-shot LLM reranker receives a candidate pool whose original order is
-already the strongest non-LLM ranking, does reranking improve nDCG@10 over that original order, and how
-much of the model's ranking follows the presentation order rather than the user's history?*
+Repeat purchases are permitted in the course benchmark. This makes recency a plausible and empirically strong signal: Latest buy scores 0.501732, compared with 0.216381 for Popularity and 0.191892 for content-based filtering. Replacing a weak retrieval pool can raise a pipeline's score without demonstrating that the language model contributes useful ranking information. A matched control is therefore essential.
 
-The design follows the course constraint that the LLM is the object of study, not a means to the highest
-score. The LLM acts only as a **Ranker**: it cannot add assets, so any difference from the control is due
-to reordering.
+Our question is: when a zero-shot LLM receives candidates already ordered by the strongest bundled non-LLM method, does it improve nDCG@10, and how sensitive is its result to candidate presentation order? The LLM is the object of study and a design constraint. It cannot introduce new assets, change the cohort or access future transactions. We submit the LLM-based variant selected on development data even though it underperforms the non-LLM control.
 
-[TEAMMATE: expand motivation if needed — why recency matters in retail investing, what a ranker could add
-in principle (e.g. using asset categories or profile), 1 short paragraph.]
+The contributions are a recency candidate pool with an asserted matched control, a candidate-order ablation, and an analysis of valid outputs and fallback failures. All reported scores and diagnostic tables can be recomputed from the released predictions and local FAR-Trans data without repeating model inference.
 
-## 2 Related Work
+<!-- PAGEBREAK -->
 
-Hou et al. (ECIR 2024, arXiv:2305.08845) show that LLMs can act as zero-shot rankers for sequential
-recommendation, but that they are sensitive to the order in which candidates are presented (position bias)
-and benefit from prompts that make recency explicit. The course LLMRank adaptation uses their sequential,
-recency-focused prompt without in-context examples or multi-permutation aggregation. Retrieve-then-rerank
-pipelines are bounded by first-stage recall, which motivates matching the pool to the strongest retrieval
-rule. LLM-Rec (arXiv:2307.15780) instead uses the LLM as an encoder that paraphrases item descriptions;
-the course Encoder reference follows that route. FAR-Trans (Sanz-Cruzado et al., 2024) provides the
-customer, asset, price and transaction records used here.
+## 2 Related work
 
-[TEAMMATE: add 2–3 recent works on LLM rerankers / position bias / repeat consumption, one sentence each,
-and say how our question differs.]
+Hou et al. (2024) investigate LLMs as zero-shot sequential recommendation rankers and identify candidate-order sensitivity. Their work motivates the course ranker and our emphasis on recency and presentation order. Our experiment concerns financial assets and compares reranking directly with the original order of an identical pool.
 
-## 3 Method
+Qin et al. (2024) study pairwise prompting for text ranking. Their results show that the ranking formulation itself matters; they do not imply that a small listwise financial reranker should outperform a strong transaction baseline. We retain the course listwise formulation rather than importing a different comparison algorithm.
 
-**Protocol (official, unchanged).** Course package `FAR_Trans_GSB_Final_433_v2`: prediction cutoff
-1 September 2021; relevant items are distinct eligible assets bought from 1 September to 30 October 2021;
-785 eligible assets; 433 official users; 10 distinct eligible assets per user; mean nDCG@10 over all users.
-All four data files match the hashes in `protocol.json`, and the bundled references reproduce exactly
-(e.g. Latest buy 0.501732).
+Tang et al. (2024) address order dependence by aggregating rankings from multiple permutations. Bito, Ren and He (2025) examine position bias specifically in LLM recommendations and propose iterative selection. These studies motivate order-robust follow-ups, but our single-shuffle ablation tests sensitivity rather than implementing their remedies. None of these external findings establishes performance on this benchmark.
 
-**Development set.** Methods were chosen on a separate development set and the official list was run
-only for the chosen variant and its order ablation. We applied the official selection rule at an earlier
-cutoff: 1 June 2021, at least one eligible Buy from 1 March, and at least three distinct eligible Buys in
-the 60-day window that ends 31 July 2021, before the official cutoff. 458 users qualify; we use the first
-200 in sha256 order. As a check, the same script with the official dates reproduces the official 433 users.
+## 3 Protocol and data availability
 
-**Candidate pool (our change).** For each user: every eligible asset bought before the cutoff, newest
-first (ISIN tie-break), then filled by popularity to 50 assets. By construction the first ten candidates
-equal the official Latest buy list, and the code asserts this for every user. The median user has 15 past
-bought assets (maximum 113), so most pools contain the full purchase history.
+We retain the official FAR_Trans_GSB_Final_433_v2 evaluation setting: cutoff 1 September 2021, a 60-day label window [2021-09-01, 2021-10-31), 433 fixed users and ten distinct eligible recommendations per user. Repeat purchases are allowed. The relevant set contains distinct eligible assets genuinely bought in the label window, including previously purchased assets. The fixed official cohort has at least three relevant assets per user. Results are conditional on this active cohort and should not be generalized to all investors.
 
-**Ranker.** The course `ranker.py` is reused unchanged: prompt, parser, validation and fallback. The
-prompt contains the as-of profile, buy counts for every past asset with metadata, the 15 most recent dated
-Buy events, and the 50 candidates; the model returns ten candidate ISINs. Model `Qwen/Qwen3-1.7B`
-(1.7 billion parameters), revision `70d244cc…`, bfloat16 on an RTX 3080 Ti, Transformers 4.57.6, greedy
-decoding, thinking disabled, 512 new tokens, 8,192-token context. On invalid output (wrong count,
-duplicate, out-of-pool ID, or a prompt that exceeds the context) the user receives the pool's original top
-ten, which equals Latest buy; no user is dropped.
+The universe contains 785 assets with metadata timestamp strictly before cutoff and at least one positive price observation strictly before cutoff. Latest pre-cutoff metadata and investor profile records are used. Full-period profitability and future price availability are not ranking inputs. An eligible asset is an offline data-availability definition, not a regulatory suitability or current tradability guarantee.
 
-**Comparisons.** (1) *Main claim:* `llmrank` vs the original order of the identical candidates.
-(2) *Order ablation:* identical candidates and prompt, only the presentation order is shuffled (seed 42).
-(3) *Pool size* (development only): 20 instead of 50 candidates, to reduce context overflow.
+Negative transaction IDs identify 38,019 reconstructed initial-position rows, which are excluded from genuine purchase history and labels. Exact duplicate transaction rows are removed by the starter; the local file contains no exact duplicates. Sales are not negative preference labels. Four source CSV hashes match the recorded manifests. Source preprocessing can include adjusted dates, so this remains a retrospective benchmark rather than a live point-in-time market simulation.
 
-## 4 Results
+Development uses the same selection rule at an earlier cutoff: 1 June 2021, at least one eligible Buy since 1 March, an available historical profile and at least three distinct eligible purchases in the next 60 days. Of 458 qualifying users, the first 200 under sha256("42:" + user ID) are retained. Their label window ends before September. This label-conditioned development cohort is intentional, follows the stated benchmark rule, and is not a history-only random sample. Development outcomes select the submitted variant; official outcomes are used only for final evaluation and its declared order ablation.
 
-| Method | Dev (200) | Official (433) | Unusable outputs (official) |
-|---|---:|---:|---:|
-| Popularity | 0.2694 | 0.2164 | — |
-| CBF | 0.1894 | 0.1919 | — |
-| Latest buy = original pool order (control) | 0.5053 | **0.5017** | — |
-| **LLM rerank, 50 candidates, recency order (submitted)** | 0.4852 | **0.4801** | 114 |
-| LLM rerank, same candidates, shuffled order | 0.4211 | 0.4364 | 128 |
-| LLM rerank, 20 candidates | 0.4736 | — | — |
+<!-- PAGEBREAK -->
 
-*Rows testing the main claim:* control 0.5017 vs reranker 0.4801 on the same 433 users and the same
-50 candidates per user. The submitted official score is reproduced by the course evaluator
-(`runs/official_latest50/evaluator_output.json`, predictions sha256 `63737ced…`).
+## 4 Method and controlled comparisons
 
-**Selection on development data.** Both LLM variants were below the control on the development set.
-We submit the better one (50 candidates). Part of its advantage over the 20-candidate variant is
-mechanical: with 50 candidates more prompts overflow (58 vs 35 of 200) and fall back to Latest buy, which
-is the stronger ranking. Fewer fallbacks mean more users actually reranked, and a lower mean.
+For each user, collect eligible assets bought before cutoff and order them by their latest genuine Buy date, descending, with ascending ISIN ties. Fill any remaining positions by Popularity, measured as the number of distinct historical buying users per asset. The candidate count is 50. The pool's first ten items must equal the bundled Latest buy baseline for every user; the code asserts this invariant. The official median history contains 15 distinct purchased assets, with a maximum of 113.
 
-**Where the model actually reranked.** On the 319 official users with a valid output the mean change is
-−0.029: 94 users improve, 132 get worse and 93 tie. The reranker rarely keeps the control's set of ten
-(13 of 319 users) and on average 7.1 of its 10 picks are assets the user has bought before, so it mostly
-reshuffles the user's history rather than introducing new assets.
+The only method change is this candidate pool. The course ranker retains its prompt, parser, eligibility validation, fallback and logging. Its zero-shot prompt includes as-of profile information, purchase counts and metadata for past assets, 15 dated recent Buy events, and candidate metadata. Missing and estimated profile values remain labelled. The model is instructed to use supplied past facts, allow repeat purchases, avoid inferred returns or suitability, and return exactly ten unique original candidate ISINs in a JSON array. No training, fine-tuning, external retrieval or few-shot demonstrations are used.
 
-**Order ablation.** Shuffling only the presentation order lowers the official score from 0.4801 to 0.4364
-(dev: 0.4852 to 0.4211). With the recency order, 54% of the model's picks come from the first ten
-presented positions (median position 9); with shuffled order this drops to 18% (median 24), and on valid
-outputs the mean change against the control falls from −0.029 to −0.093 (71 better, 187 worse). The model
-does receive the dated Buy events, but it does not recover the recency order from them: its quality
-depends mainly on being shown candidates in a good order, consistent with the position bias reported by
-Hou et al.
+The model is Qwen/Qwen3-1.7B, with approximately 1.7 billion parameters, below the course's 8B limit (Qwen Team, 2025). Recorded execution uses an RTX 3080 Ti 12 GB, bfloat16, PyTorch 2.8.0+cu128 and Transformers 4.57.6. Decoding is greedy with thinking disabled, at most 512 new tokens and a fixed 8,192-token context budget. The manifests identify a local checkpoint path but do not resolve a checkpoint revision; the model revision stated in the original README is declared provenance rather than a verified checkpoint digest.
 
-[TEAMMATE: **4.x When does the reranker help or hurt?** Split the 319 valid official users by number of
-past bought assets (e.g. ≤5, 6–20, >20) and by number of relevant assets; report mean Δ and better/worse
-counts per group (data: `runs/official_latest50/per_user.json`, `final_responses.jsonl`). One table + a
-paragraph. Then 2–3 short examples of large gains and losses: what the model moved up or down.]
+Invalid responses include wrong length, duplicate IDs, IDs outside the pool and prompts exceeding the context budget. The course implementation falls back to the unshuffled pool's original first ten. No user is dropped. The shuffle changes only candidate presentation, retaining candidate membership, historical information, model settings and the same Latest buy fallback. We independently checked the canonicalized logged contexts and candidate sets across both official runs.
 
-## 5 Failure Analysis
+The main comparison is the submitted LLM against candidate_order_first10 on identical candidates. The order ablation uses seed 42. The development-only pool-size comparison uses 20 versus 50 candidates; this changes both retrieval coverage and the chance of context overflow, so it is a pipeline comparison, not a pure context-length experiment.
 
-114 of 433 official outputs were unusable and fell back to the original order:
+## 5 Evaluation
 
-- **Context overflow (79 users).** The prompt lists every past bought asset with metadata plus 50
-  candidates; for users with long histories it exceeds 8,192 tokens and the model is never called. These
-  users are effectively served by Latest buy, which inflates the reranker's mean.
-- **Duplicate ISINs (28).** The model repeated an asset instead of returning ten distinct IDs.
-- **Out-of-pool ISIN (7).** The model produced an ID not in the candidate list. In HW3 such errors were
-  near-miss codes that differ from a real candidate by one or two characters.
+Binary DCG@10 sums 1/log2(r+1) for each relevant recommendation at rank r. nDCG divides by the ideal DCG for all eligible relevant assets, up to ten. The primary score is the equally weighted mean across all fixed users. The scorer retains empty-truth users with zero; this cohort contains none. Per-user differences and valid-output subsets are descriptive diagnostics. A valid-only subset is selected by model behavior and does not replace the all-user result. No statistical significance claim is made.
 
-No parse repairs were needed for valid outputs. Two prompts per run were identical to an earlier one and
-were served from the cache.
+<!-- PAGEBREAK -->
 
-## 6 Limitations
+## 6 Results
 
-One model of 1.7B parameters, one prompt, greedy decoding and one shuffle seed; no significance tests.
-A quarter of official users never reached the model, so the measured effect describes the 319 reranked
-users mixed with Latest buy for the rest. Prompt compression (fewer history items, shorter metadata) or a
-larger context was not tried within the deadline. The development set comes from an earlier period than
-the official window and may differ in behaviour. nDCG@10 measures purchase prediction, not suitability or
-returns; nothing here is investment advice. All results are for this protocol: they show that *this*
-reranker did not improve on Latest buy here, not that LLMs cannot help financial recommendation.
+| Method | Development, 200 | Official, 433 |
+|---|---:|---:|
+| Popularity | 0.269421 | 0.216381 |
+| CBF | 0.189404 | 0.191892 |
+| Latest buy / matched control | 0.505273 | 0.501732 |
+| Latest buy or sell | 0.479495 | 0.487530 |
+| LLM, 50, recency order | 0.485186 | 0.480132 |
+| LLM, 50, shuffled | 0.421119 | 0.436447 |
+| LLM, 20 | 0.473552 | Not run |
 
-## 7 Conclusion
+Table 1. Mean nDCG@10. The two key official rows are Latest buy / matched control and LLM with 50 candidates in recency order. All users and labels are identical within each split.
 
-Given a candidate pool already ordered by the strongest non-LLM rule, zero-shot reranking with
-Qwen3-1.7B lowered nDCG@10 from 0.5017 to 0.4801 on the official benchmark. The model's output follows the
-presentation order: shuffling the same candidates costs a further 0.044. For this task the useful signal
-lies in recency, and the tested reranker does not extract it from dated events on its own. Natural next
-steps are shorter prompts that avoid context overflow and order-robust prompting (several permutations
-with aggregation, as in Hou et al.).
+The matched control scores 0.501732 and the submitted LLM scores 0.480132: absolute change -0.021601 and relative change -4.31%. Both development pool-size variants underperform the control. The 50-candidate variant is selected because it is the stronger LLM system on development data; the official non-LLM method is retained as the control, not substituted as the final output.
 
-## Reproducibility
+The 50-candidate development run has 58 total fallbacks, of which 36 are context overflows. The 20-candidate run has 35 total fallbacks, of which 4 are overflows. The higher score of the former cannot be attributed solely to better LLM decisions: it combines broader retrieval coverage with more fallback to a stronger control. Development candidate recall rises from 0.672881 to 0.839367 when the pool grows from 20 to 50. Official candidate recall at 50 is 0.837933.
 
-Code, development user list, all run outputs (predictions, per-user scores, manifests, every prompt and raw
-response) and the exact commands are in the repository README. Commit `e7ca239`.
+![Official ranking comparison](figures/official_comparison.png)
+
+Figure 1. Official system scores. The shuffle retains the same candidates and matched fallback.
+
+### 6.1 Candidate order
+
+Shuffling decreases the all-user LLM system score by 0.043685, from 0.480132 to 0.436447. Fallback changes from 114 to 128 users, so these means mix generation behavior and validation failures. On the identical 280 users with valid outputs in both runs, nDCG falls from 0.497624 to 0.430959, a paired decrease of 0.066666. This diagnostic confirms order sensitivity within a common valid subset, without claiming a population causal effect.
+
+Among valid responses in each run, 69.7% of selected ISINs occur in the first ten presented positions for recency order, versus 18.2% after shuffle; median positions are 7 and 24. Because recency and input position coincide in the original condition, this contrast alone does not prove that the model follows position instead of history. The performance loss under shuffle shows sensitivity to presentation, while one permutation cannot identify its full mechanism.
+
+<!-- PAGEBREAK -->
+
+## 7 When reranking helps and hurts
+
+Of 433 official users, 319 receive a valid model output. Within this subset, 94 improve, 132 worsen and 93 tie the control. Mean delta is -0.029320. Only 13 retain exactly the control's set of ten; on average, 8.1 selected assets were previously bought. These are valid-output diagnostics and exclude 114 fallback users, whose recommendation lists equal the control.
+
+| Subgroup of valid users | n | Mean delta | Better | Worse | Tie |
+|---|---:|---:|---:|---:|---:|
+| History 1-5 | 53 | -0.0644 | 3 | 19 | 31 |
+| History 6-20 | 210 | -0.0156 | 71 | 85 | 54 |
+| History 21+ | 56 | -0.0474 | 20 | 28 | 8 |
+| Relevant 3 | 128 | -0.0375 | 28 | 47 | 53 |
+| Relevant 4-5 | 126 | -0.0267 | 40 | 53 | 33 |
+| Relevant 6+ | 65 | -0.0183 | 26 | 32 | 7 |
+
+Table 2. LLM minus Latest buy nDCG@10, conditional on a valid output. History denotes distinct genuine historical assets; Relevant denotes distinct evaluation positives. Row groups partition the same 319 users in two different ways.
+
+All three history bands have a negative mean change. Users with 1-5 historical assets have the largest decrease (-0.0644), with only 3 improvements against 19 deteriorations. The 6-20 group accounts for most users and has a smaller mean decrease (-0.0156). All relevance-count groups also have negative means. These descriptive groups do not establish that history size causes the ranking change, particularly because context overflow removes many long-history users from this table.
+
+### 7.1 Examples selected by observed score difference
+
+The largest loss among valid users is investor 35352C1E3739FEEB3B92: nDCG decreases from 0.7958 to 0.2611 (-0.5347). Relevant GRS359353000 moves from rank 1 to 7 and GRS015003007 from 2 to 9. GRS191213008 and GRS419003009 disappear from the top ten. This illustrates how displacing correctly ordered recent purchases can damage a strong starting list.
+
+The largest gain is investor 4879C28C9CB2D498ED97: 0.1883 to 0.4646 (+0.2762). Relevant GRS014003032 moves from 10 to 3 and GRS260333000 from 7 to 4. Relevant GRS426003000 and GRS495003006 enter at ranks 8 and 10. The model can therefore recover relevant candidates that the control places below the output cutoff.
+
+A second gain, investor C03B55092E37B477CFD0, increases from 0.4367 to 0.7039 (+0.2672): relevant GRS014003032 moves from 3 to 1 and GRS015003007 from 4 to 3. These examples are selected after evaluation to explain outcomes; they are not a representative sample or evidence about expected returns. Exact lists and selection rules are saved in analysis/results/examples.json.
+
+<!-- PAGEBREAK -->
+
+## 8 Failure analysis and runtime
+
+The submitted run uses fallback for 114 of 433 users (26.33%): 79 context overflows, 28 duplicate-ID outputs and 7 out-of-pool outputs. Thus 354 users reach a generation result, while 319 users (73.67% of the cohort, 90.11% of users with generation results) have usable output. Two generated contexts are served from cache. These denominators separate inability to fit a prompt from invalid generation. No user is silently removed from scoring.
+
+Overflow is a real limitation of the tested prompt. Full per-asset purchase history and metadata, combined with 50 candidates, exceed 8,192 tokens for 79 users. Since fallback is the stronger Latest buy control, failures partially mask the ranking degradation on users actually reranked. This should not be interpreted as evidence that longer prompts improve the language model.
+
+The official shuffle has the same 79 overflows but 26 duplicate and 23 out-of-pool outputs, yielding 128 fallbacks. The result therefore evaluates the full system, including its parser and fallback policy. Invalid cases should not be repaired selectively after inspecting ground truth.
+
+Logged non-cache generation time averages 1.984 seconds in the submitted run, totaling 698.2 seconds across 352 new calls. This excludes model loading, preprocessing, overflow checks and other wall-clock overhead. It is recorded generation latency, not a benchmark of total system runtime. No paid model API is used; electricity and GPU rental cost were not measured.
+
+## 9 Limitations and next controlled experiment
+
+This is one 1.7B model, one course prompt and one shuffle seed. Greedy decoding and saved outputs support replay, but numerically different hardware or model files may alter fresh generation. The local checkpoint revision is not resolved in the runtime manifest. The external official package is required for original inference and evaluation commands, although all reported scores can also be independently recomputed from saved predictions.
+
+The benchmark deliberately selects future-active users and allows repeat consumption. Its high recency scores are not comparable with discovery-only experiments that exclude previously bought assets. Development and official periods may differ, and conditioning subgroup analysis on valid output excludes many difficult long-context users. No significance test or general superiority claim is made. Purchase prediction does not measure suitability, risk-adjusted returns or investor welfare.
+
+The next controlled experiment should vary only presentation order across a prespecified set of permutation seeds, holding the model, candidate membership, context content, users, labels, decoding and original fallback fixed. The hypothesis is that permutation-to-permutation nDCG variation is material relative to the main -0.021601 effect. Report paired all-user changes, variance and validation failures, plus a shared-valid diagnostic. Fix the number of seeds on development data before running the official list. Prompt compression is a separate follow-up because it changes information content as well as overflow frequency.
+
+<!-- PAGEBREAK -->
+
+## 10 Conclusion
+
+The submitted zero-shot Qwen3-1.7B reranker does not improve the matched Latest buy control: nDCG@10 falls from 0.501732 to 0.480132. The same pool presented in a shuffled order scores 0.436447. A common-valid-user comparison also declines, supporting sensitivity to presentation order. The results do not justify a general claim that LLMs cannot help recommendation.
+
+The contribution is a controlled diagnosis of a specific ranker: a strong recency order is difficult to improve, valid outputs often displace relevant assets, and a substantial share of users fall back because of context or output constraints. Reliable follow-ups should examine order robustness and context handling independently rather than hiding failures or replacing the submitted LLM with the stronger non-LLM baseline.
+
+## 11 Reproducibility and submission
+
+The repository contains method code, development identities, raw prompts and generations, final parsing records, per-user metrics, five complete prediction runs and the LLM-only submission. analysis/reproduce.py verifies source hashes, recomputes every published nDCG score from transactions, reconstructs candidate pools, checks fallback and raw outputs, and regenerates the subgroup and example records. It requires no GPU or model download. Exact execution and original GPU generation commands are documented in README.md.
+
+The final submitted predictions contain 4,330 rows: ten unique eligible ISINs for each of 433 official users, under method llmrank. The archived official evaluator result and the independent recomputation both give 0.48013159388944915. The comparison control uses identical candidates and labels. No inference is rerun or method selected using official results during preparation of this report.
 
 ## References
 
-- Hou, Y. et al. Large Language Models are Zero-Shot Rankers for Recommender Systems. ECIR 2024. arXiv:2305.08845.
-- Lyu, H. et al. LLM-Rec: Personalized Recommendation via Prompting Large Language Models. arXiv:2307.15780.
-- Sanz-Cruzado, J. et al. FAR-Trans: An Investment Dataset for Financial Asset Recommendation. 2024.
-- Qwen Team. Qwen3 Technical Report. 2025. Model: https://huggingface.co/Qwen/Qwen3-1.7B
+[1] Sanz-Cruzado, Javier, Nikolaos Droukas, and Richard McCreadie. 2024. FAR-Trans: An Investment Dataset for Financial Asset Recommendation. IJCAI Workshop on Recommender Systems in Finance. https://arxiv.org/abs/2407.08692. Data: https://doi.org/10.5525/gla.researchdata.1658.
+
+[2] Hou, Yupeng, et al. 2024. Large Language Models are Zero-Shot Rankers for Recommender Systems. ECIR. https://arxiv.org/abs/2305.08845.
+
+[3] Qin, Zhen, et al. 2024. Large Language Models are Effective Text Rankers with Pairwise Ranking Prompting. Findings of NAACL. https://aclanthology.org/2024.findings-naacl.97/.
+
+[4] Tang, Raphael, Crystina Zhang, Xueguang Ma, Jimmy Lin, and Ferhan Ture. 2024. Found in the Middle: Permutation Self-Consistency Improves Listwise Ranking in Large Language Models. NAACL, 2327-2340. https://aclanthology.org/2024.naacl-long.129/.
+
+[5] Bito, Ethan, Yongli Ren, and Estrid He. 2025. Evaluating Position Bias in Large Language Model Recommendations. https://arxiv.org/abs/2508.02020.
+
+[6] Qwen Team. 2025. Qwen3 model documentation and Qwen3-1.7B model card. https://huggingface.co/Qwen/Qwen3-1.7B.

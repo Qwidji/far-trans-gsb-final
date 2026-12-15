@@ -47,6 +47,58 @@ Not included: the FAR-Trans data (download from the University of Glasgow) and t
 
 ## Environment
 
+## C2: reproduce every reported score without a GPU
+
+The completed English manuscript is in `paper/final_report.md`, with an editable
+`paper/final_report.docx` and rendered `paper/final_report.pdf`. Its scores refer to
+the archived experiment snapshot `8b6b1b7f112b30113a178bc18e66b6a51993cd0c`.
+
+From this repository root, use Python 3.12:
+
+```bash
+python -m pip install -r analysis/requirements.txt
+python -m unittest discover -s analysis -p 'test_*.py'
+python analysis/reproduce.py --data-dir /absolute/path/to/FAR-Trans
+python analysis/build_report.py
+```
+
+`--data-dir` must directly contain `transactions.csv`, `asset_information.csv`,
+`customer_information.csv`, and `close_prices.csv`. For the existing Windows
+workspace, use `--data-dir ../FAR-Trans/FAR-Trans`.
+
+The score replay requires only NumPy and pandas; it does not require the external
+course package, Qwen, CUDA, an API key or new model inference. It verifies all four
+source hashes, temporal eligibility, all individual nDCG scores, all six method
+means for each of the five runs, reconstructed candidate pools, original fallback
+lists and parsed raw model responses. It also regenerates candidate recall,
+presentation-position diagnostics, timing summaries, subgroup tables and selected
+gain/loss examples. Differences above numerical tolerance stop execution with an
+assertion failure. Results are saved in `analysis/results/verification.json`,
+`recomputed_scores.csv`, `user_analysis.csv`, `subgroups.csv`, and `examples.json`.
+
+The two key official means must be `latest_buy = 0.5017324973355878` and
+`llmrank = 0.48013159388944915`. The official shuffle mean must be
+`0.4364468099990392`. This reproduces measurement from archived outputs; the GPU
+commands below reproduce inference and require the original course package.
+
+The final analysis corrects three draft diagnostics using raw records: the official
+valid-output first-ten presentation share is 69.7% (shuffle 18.2%); the mean number
+of previously bought picks is 8.1; development overflow counts are 36 of 58 total
+fallbacks for pool 50 and 4 of 35 for pool 20. Main nDCG scores and submitted
+predictions are unchanged. `analysis/results/verification.json` records each value.
+
+`python analysis/build_report.py` regenerates Markdown, DOCX and the figure. Export
+the DOCX to PDF with a document renderer; on Windows with Microsoft Word installed:
+
+```powershell
+powershell -File analysis/export_report.ps1
+```
+
+The optional `paper/ai_review.json` supplies the completed PaperReview link when
+the manuscript is rebuilt. The link is a review record, not an experimental input.
+
+## Original inference environment
+
 - GPU: NVIDIA RTX 3080 Ti 12 GB (course machine), CUDA, bfloat16.
 - Python 3.12, PyTorch 2.8.0+cu128, Transformers 4.57.6.
 - Model: `Qwen/Qwen3-1.7B`, revision `70d244cc86ccca08cf5af4e1e306ecf908b1ad5e`, local checkpoint.
