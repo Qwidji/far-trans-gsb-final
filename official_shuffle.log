@@ -1,0 +1,11 @@
+nohup: ignoring input
+`torch_dtype` is deprecated! Use `dtype` instead!
+{"pool": "latest", "control_equals_latest_buy": 433, "past_buy_assets_median": 15, "past_buy_assets_max": 113}
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 212.16it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+candidate_order_first10: nDCG@10=0.5017
+cbf: nDCG@10=0.1919
+latest_buy: nDCG@10=0.5017
+latest_buy_or_sell: nDCG@10=0.4875
+llmrank: nDCG@10=0.4364
+popularity: nDCG@10=0.2164

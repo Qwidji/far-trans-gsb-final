@@ -1,0 +1,7202 @@
+[
+  {
+    "user_id": "870E814DB274CFA95600",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5765708893292185
+  },
+  {
+    "user_id": "870E814DB274CFA95600",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7030861797445797
+  },
+  {
+    "user_id": "870E814DB274CFA95600",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9558295932317544
+  },
+  {
+    "user_id": "870E814DB274CFA95600",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9558295932317544
+  },
+  {
+    "user_id": "870E814DB274CFA95600",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.75369761125927
+  },
+  {
+    "user_id": "870E814DB274CFA95600",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9558295932317544
+  },
+  {
+    "user_id": "94A16DE0F59F24BB77C2",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.49394517682785766
+  },
+  {
+    "user_id": "94A16DE0F59F24BB77C2",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.19519002499605084
+  },
+  {
+    "user_id": "94A16DE0F59F24BB77C2",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5135312443624667
+  },
+  {
+    "user_id": "94A16DE0F59F24BB77C2",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3638184934971571
+  },
+  {
+    "user_id": "94A16DE0F59F24BB77C2",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.25190132085971084
+  },
+  {
+    "user_id": "94A16DE0F59F24BB77C2",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5135312443624667
+  },
+  {
+    "user_id": "6FA5BF73C309CE8E9ED5",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.09546043308946735
+  },
+  {
+    "user_id": "6FA5BF73C309CE8E9ED5",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.10778915452451095
+  },
+  {
+    "user_id": "6FA5BF73C309CE8E9ED5",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.4725458388387121
+  },
+  {
+    "user_id": "6FA5BF73C309CE8E9ED5",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.527454161161288
+  },
+  {
+    "user_id": "6FA5BF73C309CE8E9ED5",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5287749092412668
+  },
+  {
+    "user_id": "6FA5BF73C309CE8E9ED5",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.4725458388387121
+  },
+  {
+    "user_id": "D63DFAE7E53493A5ADD5",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "D63DFAE7E53493A5ADD5",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "D63DFAE7E53493A5ADD5",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "D63DFAE7E53493A5ADD5",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.1480409554829326
+  },
+  {
+    "user_id": "D63DFAE7E53493A5ADD5",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "D63DFAE7E53493A5ADD5",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "8A220D47B1644E4FD349",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "8A220D47B1644E4FD349",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "8A220D47B1644E4FD349",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.16716045496620227
+  },
+  {
+    "user_id": "8A220D47B1644E4FD349",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "8A220D47B1644E4FD349",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.16716045496620227
+  },
+  {
+    "user_id": "8A220D47B1644E4FD349",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.16716045496620227
+  },
+  {
+    "user_id": "7C47A9688FCAF09968BA",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "7C47A9688FCAF09968BA",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6105456988825855
+  },
+  {
+    "user_id": "7C47A9688FCAF09968BA",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "7C47A9688FCAF09968BA",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "7C47A9688FCAF09968BA",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "7C47A9688FCAF09968BA",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "42DD1D76D74555926931",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.3068980162565852
+  },
+  {
+    "user_id": "42DD1D76D74555926931",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "42DD1D76D74555926931",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.6144748978294176
+  },
+  {
+    "user_id": "42DD1D76D74555926931",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4628929736811334
+  },
+  {
+    "user_id": "42DD1D76D74555926931",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7715359168226731
+  },
+  {
+    "user_id": "42DD1D76D74555926931",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.6144748978294176
+  },
+  {
+    "user_id": "3D572B4F6A4E9682A51F",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "3D572B4F6A4E9682A51F",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "3D572B4F6A4E9682A51F",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5493640533376876
+  },
+  {
+    "user_id": "3D572B4F6A4E9682A51F",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5449960234716783
+  },
+  {
+    "user_id": "3D572B4F6A4E9682A51F",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5493640533376876
+  },
+  {
+    "user_id": "3D572B4F6A4E9682A51F",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5493640533376876
+  },
+  {
+    "user_id": "CCC31AAC91FBFD8D36F7",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.3044671974905181
+  },
+  {
+    "user_id": "CCC31AAC91FBFD8D36F7",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "CCC31AAC91FBFD8D36F7",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "CCC31AAC91FBFD8D36F7",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.5307212739772434
+  },
+  {
+    "user_id": "CCC31AAC91FBFD8D36F7",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.18154179253735267
+  },
+  {
+    "user_id": "CCC31AAC91FBFD8D36F7",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "E85E009E538F05FD9C73",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6333518746717375
+  },
+  {
+    "user_id": "E85E009E538F05FD9C73",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.24630238874073
+  },
+  {
+    "user_id": "E85E009E538F05FD9C73",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.625524935148309
+  },
+  {
+    "user_id": "E85E009E538F05FD9C73",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.625524935148309
+  },
+  {
+    "user_id": "E85E009E538F05FD9C73",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5883300173403988
+  },
+  {
+    "user_id": "E85E009E538F05FD9C73",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.625524935148309
+  },
+  {
+    "user_id": "597FB1D8B276ECE017C9",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.18833918526767934
+  },
+  {
+    "user_id": "597FB1D8B276ECE017C9",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.2381129204348816
+  },
+  {
+    "user_id": "597FB1D8B276ECE017C9",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.28162497265977743
+  },
+  {
+    "user_id": "597FB1D8B276ECE017C9",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.24738635904833423
+  },
+  {
+    "user_id": "597FB1D8B276ECE017C9",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.2783925802803429
+  },
+  {
+    "user_id": "597FB1D8B276ECE017C9",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.28162497265977743
+  },
+  {
+    "user_id": "40AEFC373A627B62F035",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "40AEFC373A627B62F035",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "40AEFC373A627B62F035",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.8062079522181139
+  },
+  {
+    "user_id": "40AEFC373A627B62F035",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.8122682216087221
+  },
+  {
+    "user_id": "40AEFC373A627B62F035",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.4226415848467783
+  },
+  {
+    "user_id": "40AEFC373A627B62F035",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.8062079522181139
+  },
+  {
+    "user_id": "A6E12D78674F0A731C4F",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.1208113026994942
+  },
+  {
+    "user_id": "A6E12D78674F0A731C4F",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "A6E12D78674F0A731C4F",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.5001821251774541
+  },
+  {
+    "user_id": "A6E12D78674F0A731C4F",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.5346498846065161
+  },
+  {
+    "user_id": "A6E12D78674F0A731C4F",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3980847300545424
+  },
+  {
+    "user_id": "A6E12D78674F0A731C4F",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.5001821251774541
+  },
+  {
+    "user_id": "A89930E3D8B8076E5456",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.3265208687926954
+  },
+  {
+    "user_id": "A89930E3D8B8076E5456",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4123144993714363
+  },
+  {
+    "user_id": "A89930E3D8B8076E5456",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.3352780388452758
+  },
+  {
+    "user_id": "A89930E3D8B8076E5456",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.2437748474873753
+  },
+  {
+    "user_id": "A89930E3D8B8076E5456",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.3897233752935702
+  },
+  {
+    "user_id": "A89930E3D8B8076E5456",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.3352780388452758
+  },
+  {
+    "user_id": "520FBB29F54E166E3A6E",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "520FBB29F54E166E3A6E",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "520FBB29F54E166E3A6E",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.48522855511632257
+  },
+  {
+    "user_id": "520FBB29F54E166E3A6E",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.34519134224686937
+  },
+  {
+    "user_id": "520FBB29F54E166E3A6E",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.48522855511632257
+  },
+  {
+    "user_id": "520FBB29F54E166E3A6E",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.48522855511632257
+  },
+  {
+    "user_id": "78ECC8D5610680952A83",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "78ECC8D5610680952A83",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "78ECC8D5610680952A83",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.40179981797758046
+  },
+  {
+    "user_id": "78ECC8D5610680952A83",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6340499455108034
+  },
+  {
+    "user_id": "78ECC8D5610680952A83",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.41618115554873086
+  },
+  {
+    "user_id": "78ECC8D5610680952A83",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.40179981797758046
+  },
+  {
+    "user_id": "DA53396E1C3FFF901DA7",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.2532778777010656
+  },
+  {
+    "user_id": "DA53396E1C3FFF901DA7",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "DA53396E1C3FFF901DA7",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.11284514134893527
+  },
+  {
+    "user_id": "DA53396E1C3FFF901DA7",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "DA53396E1C3FFF901DA7",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "DA53396E1C3FFF901DA7",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.11284514134893527
+  },
+  {
+    "user_id": "DB2C79C710ED9A9843FC",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.22415199495126517
+  },
+  {
+    "user_id": "DB2C79C710ED9A9843FC",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.42528080921194816
+  },
+  {
+    "user_id": "DB2C79C710ED9A9843FC",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.49700386494564425
+  },
+  {
+    "user_id": "DB2C79C710ED9A9843FC",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.5640948409036539
+  },
+  {
+    "user_id": "DB2C79C710ED9A9843FC",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.6102766247064298
+  },
+  {
+    "user_id": "DB2C79C710ED9A9843FC",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.49700386494564425
+  },
+  {
+    "user_id": "C17746121B7DC8EE0B6D",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4441228664487979
+  },
+  {
+    "user_id": "C17746121B7DC8EE0B6D",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.40179981797758046
+  },
+  {
+    "user_id": "C17746121B7DC8EE0B6D",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6105456988825855
+  },
+  {
+    "user_id": "C17746121B7DC8EE0B6D",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6105456988825855
+  },
+  {
+    "user_id": "C17746121B7DC8EE0B6D",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6364391809889587
+  },
+  {
+    "user_id": "C17746121B7DC8EE0B6D",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6105456988825855
+  },
+  {
+    "user_id": "B315812B3F018D62AF42",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3903800499921017
+  },
+  {
+    "user_id": "B315812B3F018D62AF42",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "B315812B3F018D62AF42",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.19519002499605084
+  },
+  {
+    "user_id": "B315812B3F018D62AF42",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.19519002499605084
+  },
+  {
+    "user_id": "B315812B3F018D62AF42",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "B315812B3F018D62AF42",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.19519002499605084
+  },
+  {
+    "user_id": "D546FDEAE14883D2F494",
+    "method": "popularity",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.28371255449703187
+  },
+  {
+    "user_id": "D546FDEAE14883D2F494",
+    "method": "cbf",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.06943122193677727
+  },
+  {
+    "user_id": "D546FDEAE14883D2F494",
+    "method": "latest_buy",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.08514311764162098
+  },
+  {
+    "user_id": "D546FDEAE14883D2F494",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.08514311764162098
+  },
+  {
+    "user_id": "D546FDEAE14883D2F494",
+    "method": "llmrank",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.22793826167775832
+  },
+  {
+    "user_id": "D546FDEAE14883D2F494",
+    "method": "candidate_order_first10",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.08514311764162098
+  },
+  {
+    "user_id": "FEE4BC0D5949E5FC70B8",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4441228664487979
+  },
+  {
+    "user_id": "FEE4BC0D5949E5FC70B8",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "FEE4BC0D5949E5FC70B8",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.18154179253735267
+  },
+  {
+    "user_id": "FEE4BC0D5949E5FC70B8",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.16716045496620227
+  },
+  {
+    "user_id": "FEE4BC0D5949E5FC70B8",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "FEE4BC0D5949E5FC70B8",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.18154179253735267
+  },
+  {
+    "user_id": "A11DDA07702B64723B86",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.2476427880871277
+  },
+  {
+    "user_id": "A11DDA07702B64723B86",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "A11DDA07702B64723B86",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.8223723458399597
+  },
+  {
+    "user_id": "A11DDA07702B64723B86",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3903800499921017
+  },
+  {
+    "user_id": "A11DDA07702B64723B86",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.8223723458399597
+  },
+  {
+    "user_id": "A11DDA07702B64723B86",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.8223723458399597
+  },
+  {
+    "user_id": "E839DEF673214AE0D8B9",
+    "method": "popularity",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.14279514403613733
+  },
+  {
+    "user_id": "E839DEF673214AE0D8B9",
+    "method": "cbf",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "E839DEF673214AE0D8B9",
+    "method": "latest_buy",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.4073174795910971
+  },
+  {
+    "user_id": "E839DEF673214AE0D8B9",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.47938213678331176
+  },
+  {
+    "user_id": "E839DEF673214AE0D8B9",
+    "method": "llmrank",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.4073174795910971
+  },
+  {
+    "user_id": "E839DEF673214AE0D8B9",
+    "method": "candidate_order_first10",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.4073174795910971
+  },
+  {
+    "user_id": "A3475AFF8E18AE9B6DDE",
+    "method": "popularity",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.42914113378860647
+  },
+  {
+    "user_id": "A3475AFF8E18AE9B6DDE",
+    "method": "cbf",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.40741536676357565
+  },
+  {
+    "user_id": "A3475AFF8E18AE9B6DDE",
+    "method": "latest_buy",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.6275071330616558
+  },
+  {
+    "user_id": "A3475AFF8E18AE9B6DDE",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.6437684113853991
+  },
+  {
+    "user_id": "A3475AFF8E18AE9B6DDE",
+    "method": "llmrank",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.6275071330616558
+  },
+  {
+    "user_id": "A3475AFF8E18AE9B6DDE",
+    "method": "candidate_order_first10",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.6275071330616558
+  },
+  {
+    "user_id": "AB791087EC49914660AD",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.16958010263680806
+  },
+  {
+    "user_id": "AB791087EC49914660AD",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3391602052736161
+  },
+  {
+    "user_id": "AB791087EC49914660AD",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.23819820987960558
+  },
+  {
+    "user_id": "AB791087EC49914660AD",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.2591217516005785
+  },
+  {
+    "user_id": "AB791087EC49914660AD",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.29039140533630226
+  },
+  {
+    "user_id": "AB791087EC49914660AD",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.23819820987960558
+  },
+  {
+    "user_id": "93461BB72941AC9E70A3",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "93461BB72941AC9E70A3",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "93461BB72941AC9E70A3",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "93461BB72941AC9E70A3",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "93461BB72941AC9E70A3",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "93461BB72941AC9E70A3",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F99D6056842B7B529459",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F99D6056842B7B529459",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F99D6056842B7B529459",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F99D6056842B7B529459",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F99D6056842B7B529459",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F99D6056842B7B529459",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "71267E7B007A2FB67347",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.10209739512291163
+  },
+  {
+    "user_id": "71267E7B007A2FB67347",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3391602052736161
+  },
+  {
+    "user_id": "71267E7B007A2FB67347",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.8051628502199797
+  },
+  {
+    "user_id": "71267E7B007A2FB67347",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6504460199135362
+  },
+  {
+    "user_id": "71267E7B007A2FB67347",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.7227265726449519
+  },
+  {
+    "user_id": "71267E7B007A2FB67347",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.8051628502199797
+  },
+  {
+    "user_id": "D6F3710531F08CD6D7DC",
+    "method": "popularity",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "D6F3710531F08CD6D7DC",
+    "method": "cbf",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "D6F3710531F08CD6D7DC",
+    "method": "latest_buy",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.2354078440015845
+  },
+  {
+    "user_id": "D6F3710531F08CD6D7DC",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.44089430605518526
+  },
+  {
+    "user_id": "D6F3710531F08CD6D7DC",
+    "method": "llmrank",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.2354078440015845
+  },
+  {
+    "user_id": "D6F3710531F08CD6D7DC",
+    "method": "candidate_order_first10",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.2354078440015845
+  },
+  {
+    "user_id": "0E8C593A6A1B1C42EA1C",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "0E8C593A6A1B1C42EA1C",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.13565197343244778
+  },
+  {
+    "user_id": "0E8C593A6A1B1C42EA1C",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.431733884398313
+  },
+  {
+    "user_id": "0E8C593A6A1B1C42EA1C",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "0E8C593A6A1B1C42EA1C",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.431733884398313
+  },
+  {
+    "user_id": "0E8C593A6A1B1C42EA1C",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.431733884398313
+  },
+  {
+    "user_id": "6CCB559F48BD168BB227",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6049306994552042
+  },
+  {
+    "user_id": "6CCB559F48BD168BB227",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4652347214527331
+  },
+  {
+    "user_id": "6CCB559F48BD168BB227",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4776237035032179
+  },
+  {
+    "user_id": "6CCB559F48BD168BB227",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4632423659320675
+  },
+  {
+    "user_id": "6CCB559F48BD168BB227",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.13565197343244778
+  },
+  {
+    "user_id": "6CCB559F48BD168BB227",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4776237035032179
+  },
+  {
+    "user_id": "1D17FF46634B94237E7D",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.33357335352434897
+  },
+  {
+    "user_id": "1D17FF46634B94237E7D",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.3638242329768377
+  },
+  {
+    "user_id": "1D17FF46634B94237E7D",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.897617883552293
+  },
+  {
+    "user_id": "1D17FF46634B94237E7D",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.8497378014613879
+  },
+  {
+    "user_id": "1D17FF46634B94237E7D",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5709662133861838
+  },
+  {
+    "user_id": "1D17FF46634B94237E7D",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.897617883552293
+  },
+  {
+    "user_id": "75393604461CA3F6C2E3",
+    "method": "popularity",
+    "relevant_count": 13,
+    "ndcg_at_10": 0.4729327934832575
+  },
+  {
+    "user_id": "75393604461CA3F6C2E3",
+    "method": "cbf",
+    "relevant_count": 13,
+    "ndcg_at_10": 0.13886244387355454
+  },
+  {
+    "user_id": "75393604461CA3F6C2E3",
+    "method": "latest_buy",
+    "relevant_count": 13,
+    "ndcg_at_10": 0.45449827622138
+  },
+  {
+    "user_id": "75393604461CA3F6C2E3",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 13,
+    "ndcg_at_10": 0.36792125721353275
+  },
+  {
+    "user_id": "75393604461CA3F6C2E3",
+    "method": "llmrank",
+    "relevant_count": 13,
+    "ndcg_at_10": 0.45449827622138
+  },
+  {
+    "user_id": "75393604461CA3F6C2E3",
+    "method": "candidate_order_first10",
+    "relevant_count": 13,
+    "ndcg_at_10": 0.45449827622138
+  },
+  {
+    "user_id": "FCD947C0D99E4B092EA1",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.13743816645714543
+  },
+  {
+    "user_id": "FCD947C0D99E4B092EA1",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "FCD947C0D99E4B092EA1",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7949033785505174
+  },
+  {
+    "user_id": "FCD947C0D99E4B092EA1",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7797364745058696
+  },
+  {
+    "user_id": "FCD947C0D99E4B092EA1",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.6730234638881232
+  },
+  {
+    "user_id": "FCD947C0D99E4B092EA1",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7949033785505174
+  },
+  {
+    "user_id": "2F3CF8DA8E3CE832E49C",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "2F3CF8DA8E3CE832E49C",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.370291336443826
+  },
+  {
+    "user_id": "2F3CF8DA8E3CE832E49C",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6364391809889587
+  },
+  {
+    "user_id": "2F3CF8DA8E3CE832E49C",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6364391809889587
+  },
+  {
+    "user_id": "2F3CF8DA8E3CE832E49C",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6364391809889587
+  },
+  {
+    "user_id": "2F3CF8DA8E3CE832E49C",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6364391809889587
+  },
+  {
+    "user_id": "0A8F4C100642DAC42D40",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.1909208661789347
+  },
+  {
+    "user_id": "0A8F4C100642DAC42D40",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "0A8F4C100642DAC42D40",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5709662133861838
+  },
+  {
+    "user_id": "0A8F4C100642DAC42D40",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.8227286033360878
+  },
+  {
+    "user_id": "0A8F4C100642DAC42D40",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.369484983503801
+  },
+  {
+    "user_id": "0A8F4C100642DAC42D40",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5709662133861838
+  },
+  {
+    "user_id": "F3CFFB7816B73A871B60",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9828920819566879
+  },
+  {
+    "user_id": "F3CFFB7816B73A871B60",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9828920819566879
+  },
+  {
+    "user_id": "F3CFFB7816B73A871B60",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7045057227504283
+  },
+  {
+    "user_id": "F3CFFB7816B73A871B60",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6955762265703532
+  },
+  {
+    "user_id": "F3CFFB7816B73A871B60",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5883300173403988
+  },
+  {
+    "user_id": "F3CFFB7816B73A871B60",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7045057227504283
+  },
+  {
+    "user_id": "3B5E618EF75B0E2EEF7D",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.4935232796777482
+  },
+  {
+    "user_id": "3B5E618EF75B0E2EEF7D",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.30798345931689824
+  },
+  {
+    "user_id": "3B5E618EF75B0E2EEF7D",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.4725458388387121
+  },
+  {
+    "user_id": "3B5E618EF75B0E2EEF7D",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.4725458388387121
+  },
+  {
+    "user_id": "3B5E618EF75B0E2EEF7D",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5600175529401203
+  },
+  {
+    "user_id": "3B5E618EF75B0E2EEF7D",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.4725458388387121
+  },
+  {
+    "user_id": "E733510BCCEDDD467047",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "E733510BCCEDDD467047",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3391602052736161
+  },
+  {
+    "user_id": "E733510BCCEDDD467047",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3347975674340217
+  },
+  {
+    "user_id": "E733510BCCEDDD467047",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.23330247263525344
+  },
+  {
+    "user_id": "E733510BCCEDDD467047",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.252016380211836
+  },
+  {
+    "user_id": "E733510BCCEDDD467047",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3347975674340217
+  },
+  {
+    "user_id": "337EBD297DD8B480956D",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7777061538487877
+  },
+  {
+    "user_id": "337EBD297DD8B480956D",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.18154179253735267
+  },
+  {
+    "user_id": "337EBD297DD8B480956D",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4776237035032179
+  },
+  {
+    "user_id": "337EBD297DD8B480956D",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.5307212739772434
+  },
+  {
+    "user_id": "337EBD297DD8B480956D",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.431733884398313
+  },
+  {
+    "user_id": "337EBD297DD8B480956D",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4776237035032179
+  },
+  {
+    "user_id": "8F73377DB8BDAF7D41AA",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.1480409554829326
+  },
+  {
+    "user_id": "8F73377DB8BDAF7D41AA",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "8F73377DB8BDAF7D41AA",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.43734888382569426
+  },
+  {
+    "user_id": "8F73377DB8BDAF7D41AA",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.370291336443826
+  },
+  {
+    "user_id": "8F73377DB8BDAF7D41AA",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.18154179253735267
+  },
+  {
+    "user_id": "8F73377DB8BDAF7D41AA",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.43734888382569426
+  },
+  {
+    "user_id": "8455105228D335921E58",
+    "method": "popularity",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.16410877281833391
+  },
+  {
+    "user_id": "8455105228D335921E58",
+    "method": "cbf",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.1089364926177559
+  },
+  {
+    "user_id": "8455105228D335921E58",
+    "method": "latest_buy",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.44089430605518526
+  },
+  {
+    "user_id": "8455105228D335921E58",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.28240923066366025
+  },
+  {
+    "user_id": "8455105228D335921E58",
+    "method": "llmrank",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.44089430605518526
+  },
+  {
+    "user_id": "8455105228D335921E58",
+    "method": "candidate_order_first10",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.44089430605518526
+  },
+  {
+    "user_id": "1701BEC2CEA687F0E153",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6366824387328317
+  },
+  {
+    "user_id": "1701BEC2CEA687F0E153",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3973220069685352
+  },
+  {
+    "user_id": "1701BEC2CEA687F0E153",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.44149241373678083
+  },
+  {
+    "user_id": "1701BEC2CEA687F0E153",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.44149241373678083
+  },
+  {
+    "user_id": "1701BEC2CEA687F0E153",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.44149241373678083
+  },
+  {
+    "user_id": "1701BEC2CEA687F0E153",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.44149241373678083
+  },
+  {
+    "user_id": "1160F21A7DA8487CFFEF",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "1160F21A7DA8487CFFEF",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "1160F21A7DA8487CFFEF",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.43734888382569426
+  },
+  {
+    "user_id": "1160F21A7DA8487CFFEF",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.431733884398313
+  },
+  {
+    "user_id": "1160F21A7DA8487CFFEF",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "1160F21A7DA8487CFFEF",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.43734888382569426
+  },
+  {
+    "user_id": "63D4E83DB5C34F26538F",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.7227265726449519
+  },
+  {
+    "user_id": "63D4E83DB5C34F26538F",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.786448942643397
+  },
+  {
+    "user_id": "63D4E83DB5C34F26538F",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "63D4E83DB5C34F26538F",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6807182344492225
+  },
+  {
+    "user_id": "63D4E83DB5C34F26538F",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "63D4E83DB5C34F26538F",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "5E7633BCD849D3264338",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.10778915452451095
+  },
+  {
+    "user_id": "5E7633BCD849D3264338",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "5E7633BCD849D3264338",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.6062178429497025
+  },
+  {
+    "user_id": "5E7633BCD849D3264338",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.39806284658828084
+  },
+  {
+    "user_id": "5E7633BCD849D3264338",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.6283216323275591
+  },
+  {
+    "user_id": "5E7633BCD849D3264338",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.6062178429497025
+  },
+  {
+    "user_id": "A83A4F709AB1ED7466EA",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.7618870795651186
+  },
+  {
+    "user_id": "A83A4F709AB1ED7466EA",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5896084319766757
+  },
+  {
+    "user_id": "A83A4F709AB1ED7466EA",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.8829374068620365
+  },
+  {
+    "user_id": "A83A4F709AB1ED7466EA",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.8829374068620365
+  },
+  {
+    "user_id": "A83A4F709AB1ED7466EA",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.8829374068620365
+  },
+  {
+    "user_id": "A83A4F709AB1ED7466EA",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.8829374068620365
+  },
+  {
+    "user_id": "0F414D7199A4D5D86AF9",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.13012668333070054
+  },
+  {
+    "user_id": "0F414D7199A4D5D86AF9",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "0F414D7199A4D5D86AF9",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3191471544989227
+  },
+  {
+    "user_id": "0F414D7199A4D5D86AF9",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.2691828628414762
+  },
+  {
+    "user_id": "0F414D7199A4D5D86AF9",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3191471544989227
+  },
+  {
+    "user_id": "0F414D7199A4D5D86AF9",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3191471544989227
+  },
+  {
+    "user_id": "899712A8A240B4569D1E",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.1480409554829326
+  },
+  {
+    "user_id": "899712A8A240B4569D1E",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "899712A8A240B4569D1E",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.41618115554873086
+  },
+  {
+    "user_id": "899712A8A240B4569D1E",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.41618115554873086
+  },
+  {
+    "user_id": "899712A8A240B4569D1E",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.18154179253735267
+  },
+  {
+    "user_id": "899712A8A240B4569D1E",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.41618115554873086
+  },
+  {
+    "user_id": "C62F86794F575D6B6D22",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7039180890341347
+  },
+  {
+    "user_id": "C62F86794F575D6B6D22",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6257049680303419
+  },
+  {
+    "user_id": "C62F86794F575D6B6D22",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "C62F86794F575D6B6D22",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "C62F86794F575D6B6D22",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "C62F86794F575D6B6D22",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "AC5BCAF7299C672160AF",
+    "method": "popularity",
+    "relevant_count": 31,
+    "ndcg_at_10": 0.7753366239771083
+  },
+  {
+    "user_id": "AC5BCAF7299C672160AF",
+    "method": "cbf",
+    "relevant_count": 31,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "AC5BCAF7299C672160AF",
+    "method": "latest_buy",
+    "relevant_count": 31,
+    "ndcg_at_10": 0.539987338899539
+  },
+  {
+    "user_id": "AC5BCAF7299C672160AF",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 31,
+    "ndcg_at_10": 0.6947651160602988
+  },
+  {
+    "user_id": "AC5BCAF7299C672160AF",
+    "method": "llmrank",
+    "relevant_count": 31,
+    "ndcg_at_10": 0.539987338899539
+  },
+  {
+    "user_id": "AC5BCAF7299C672160AF",
+    "method": "candidate_order_first10",
+    "relevant_count": 31,
+    "ndcg_at_10": 0.539987338899539
+  },
+  {
+    "user_id": "579302D474C5E3E28C45",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "579302D474C5E3E28C45",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "579302D474C5E3E28C45",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.529399628450727
+  },
+  {
+    "user_id": "579302D474C5E3E28C45",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.4344408246906201
+  },
+  {
+    "user_id": "579302D474C5E3E28C45",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.529399628450727
+  },
+  {
+    "user_id": "579302D474C5E3E28C45",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.529399628450727
+  },
+  {
+    "user_id": "DD35198E5AFDB753ED0D",
+    "method": "popularity",
+    "relevant_count": 23,
+    "ndcg_at_10": 0.07336392209936005
+  },
+  {
+    "user_id": "DD35198E5AFDB753ED0D",
+    "method": "cbf",
+    "relevant_count": 23,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "DD35198E5AFDB753ED0D",
+    "method": "latest_buy",
+    "relevant_count": 23,
+    "ndcg_at_10": 0.9363792118010481
+  },
+  {
+    "user_id": "DD35198E5AFDB753ED0D",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 23,
+    "ndcg_at_10": 0.9363792118010481
+  },
+  {
+    "user_id": "DD35198E5AFDB753ED0D",
+    "method": "llmrank",
+    "relevant_count": 23,
+    "ndcg_at_10": 0.9363792118010481
+  },
+  {
+    "user_id": "DD35198E5AFDB753ED0D",
+    "method": "candidate_order_first10",
+    "relevant_count": 23,
+    "ndcg_at_10": 0.9363792118010481
+  },
+  {
+    "user_id": "8552F3B2CA592E3ECE79",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3903800499921017
+  },
+  {
+    "user_id": "8552F3B2CA592E3ECE79",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "8552F3B2CA592E3ECE79",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6366824387328317
+  },
+  {
+    "user_id": "8552F3B2CA592E3ECE79",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.4144299250118475
+  },
+  {
+    "user_id": "8552F3B2CA592E3ECE79",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6366824387328317
+  },
+  {
+    "user_id": "8552F3B2CA592E3ECE79",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6366824387328317
+  },
+  {
+    "user_id": "CD46D911873F5C01674C",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.787702056960637
+  },
+  {
+    "user_id": "CD46D911873F5C01674C",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7327711443782633
+  },
+  {
+    "user_id": "CD46D911873F5C01674C",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7486761295186739
+  },
+  {
+    "user_id": "CD46D911873F5C01674C",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7486761295186739
+  },
+  {
+    "user_id": "CD46D911873F5C01674C",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6096199500078984
+  },
+  {
+    "user_id": "CD46D911873F5C01674C",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7486761295186739
+  },
+  {
+    "user_id": "A3764F2DED9370F9F68A",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "A3764F2DED9370F9F68A",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "A3764F2DED9370F9F68A",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.9060254355346823
+  },
+  {
+    "user_id": "A3764F2DED9370F9F68A",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.8070380459557518
+  },
+  {
+    "user_id": "A3764F2DED9370F9F68A",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6364391809889587
+  },
+  {
+    "user_id": "A3764F2DED9370F9F68A",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.9060254355346823
+  },
+  {
+    "user_id": "26ED227007A7F2ABBB3E",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "26ED227007A7F2ABBB3E",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.13032376591037065
+  },
+  {
+    "user_id": "26ED227007A7F2ABBB3E",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "26ED227007A7F2ABBB3E",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "26ED227007A7F2ABBB3E",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.10778915452451095
+  },
+  {
+    "user_id": "26ED227007A7F2ABBB3E",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "377A689B26BD3A687288",
+    "method": "popularity",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.28762634971412726
+  },
+  {
+    "user_id": "377A689B26BD3A687288",
+    "method": "cbf",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "377A689B26BD3A687288",
+    "method": "latest_buy",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.4631896595828492
+  },
+  {
+    "user_id": "377A689B26BD3A687288",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.522495596791931
+  },
+  {
+    "user_id": "377A689B26BD3A687288",
+    "method": "llmrank",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.3683756341388872
+  },
+  {
+    "user_id": "377A689B26BD3A687288",
+    "method": "candidate_order_first10",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.4631896595828492
+  },
+  {
+    "user_id": "7F5FB0B6C3AA2D8D5D0C",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.39106560501896365
+  },
+  {
+    "user_id": "7F5FB0B6C3AA2D8D5D0C",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "7F5FB0B6C3AA2D8D5D0C",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "7F5FB0B6C3AA2D8D5D0C",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "7F5FB0B6C3AA2D8D5D0C",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "7F5FB0B6C3AA2D8D5D0C",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "B91B62F1A40AF0BE9D4C",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "B91B62F1A40AF0BE9D4C",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "B91B62F1A40AF0BE9D4C",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.14126697285982898
+  },
+  {
+    "user_id": "B91B62F1A40AF0BE9D4C",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "B91B62F1A40AF0BE9D4C",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "B91B62F1A40AF0BE9D4C",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.14126697285982898
+  },
+  {
+    "user_id": "8362E9E41084FB4CD374",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "8362E9E41084FB4CD374",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "8362E9E41084FB4CD374",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4441228664487979
+  },
+  {
+    "user_id": "8362E9E41084FB4CD374",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.38364913903790027
+  },
+  {
+    "user_id": "8362E9E41084FB4CD374",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "8362E9E41084FB4CD374",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4441228664487979
+  },
+  {
+    "user_id": "5F910E650BAFFF9D8F9E",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.2601414854823592
+  },
+  {
+    "user_id": "5F910E650BAFFF9D8F9E",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.3727892582642587
+  },
+  {
+    "user_id": "5F910E650BAFFF9D8F9E",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.49606005632380007
+  },
+  {
+    "user_id": "5F910E650BAFFF9D8F9E",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.49606005632380007
+  },
+  {
+    "user_id": "5F910E650BAFFF9D8F9E",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.6920788373899057
+  },
+  {
+    "user_id": "5F910E650BAFFF9D8F9E",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.49606005632380007
+  },
+  {
+    "user_id": "51CC7F7FF9D92BF492DF",
+    "method": "popularity",
+    "relevant_count": 18,
+    "ndcg_at_10": 0.13961814555374907
+  },
+  {
+    "user_id": "51CC7F7FF9D92BF492DF",
+    "method": "cbf",
+    "relevant_count": 18,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "51CC7F7FF9D92BF492DF",
+    "method": "latest_buy",
+    "relevant_count": 18,
+    "ndcg_at_10": 0.14201905717762703
+  },
+  {
+    "user_id": "51CC7F7FF9D92BF492DF",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 18,
+    "ndcg_at_10": 0.21408371436984164
+  },
+  {
+    "user_id": "51CC7F7FF9D92BF492DF",
+    "method": "llmrank",
+    "relevant_count": 18,
+    "ndcg_at_10": 0.14201905717762703
+  },
+  {
+    "user_id": "51CC7F7FF9D92BF492DF",
+    "method": "candidate_order_first10",
+    "relevant_count": 18,
+    "ndcg_at_10": 0.14201905717762703
+  },
+  {
+    "user_id": "61DBC130C9FB8E196575",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.1480409554829326
+  },
+  {
+    "user_id": "61DBC130C9FB8E196575",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.1480409554829326
+  },
+  {
+    "user_id": "61DBC130C9FB8E196575",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.18154179253735267
+  },
+  {
+    "user_id": "61DBC130C9FB8E196575",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.1480409554829326
+  },
+  {
+    "user_id": "61DBC130C9FB8E196575",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6719882468370725
+  },
+  {
+    "user_id": "61DBC130C9FB8E196575",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.18154179253735267
+  },
+  {
+    "user_id": "0716E7A894A1F8C9A395",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.123151194370365
+  },
+  {
+    "user_id": "0716E7A894A1F8C9A395",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "0716E7A894A1F8C9A395",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.11284514134893527
+  },
+  {
+    "user_id": "0716E7A894A1F8C9A395",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.13012668333070054
+  },
+  {
+    "user_id": "0716E7A894A1F8C9A395",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.11284514134893527
+  },
+  {
+    "user_id": "0716E7A894A1F8C9A395",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.11284514134893527
+  },
+  {
+    "user_id": "24E5F4D1A697027A0882",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3391602052736161
+  },
+  {
+    "user_id": "24E5F4D1A697027A0882",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.21398626473452756
+  },
+  {
+    "user_id": "24E5F4D1A697027A0882",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3402956050025172
+  },
+  {
+    "user_id": "24E5F4D1A697027A0882",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.34085783682463
+  },
+  {
+    "user_id": "24E5F4D1A697027A0882",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3402956050025172
+  },
+  {
+    "user_id": "24E5F4D1A697027A0882",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3402956050025172
+  },
+  {
+    "user_id": "9B302AFE739E9BFADF66",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "9B302AFE739E9BFADF66",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "9B302AFE739E9BFADF66",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.529399628450727
+  },
+  {
+    "user_id": "9B302AFE739E9BFADF66",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.4344408246906201
+  },
+  {
+    "user_id": "9B302AFE739E9BFADF66",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5508786986191235
+  },
+  {
+    "user_id": "9B302AFE739E9BFADF66",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.529399628450727
+  },
+  {
+    "user_id": "6F0413537CADCBB350A5",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "6F0413537CADCBB350A5",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "6F0413537CADCBB350A5",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "6F0413537CADCBB350A5",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "6F0413537CADCBB350A5",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "6F0413537CADCBB350A5",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4898E258F2AEAD652C98",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4776237035032179
+  },
+  {
+    "user_id": "4898E258F2AEAD652C98",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4898E258F2AEAD652C98",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4898E258F2AEAD652C98",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4898E258F2AEAD652C98",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4898E258F2AEAD652C98",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "6DCFD33DA4C2E96EFADD",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.1909208661789347
+  },
+  {
+    "user_id": "6DCFD33DA4C2E96EFADD",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.2987100207034456
+  },
+  {
+    "user_id": "6DCFD33DA4C2E96EFADD",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.711318759689527
+  },
+  {
+    "user_id": "6DCFD33DA4C2E96EFADD",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.7016782760391698
+  },
+  {
+    "user_id": "6DCFD33DA4C2E96EFADD",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.711318759689527
+  },
+  {
+    "user_id": "6DCFD33DA4C2E96EFADD",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.711318759689527
+  },
+  {
+    "user_id": "71204CF37D52BA18F999",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.5857421563596759
+  },
+  {
+    "user_id": "71204CF37D52BA18F999",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.539929434207294
+  },
+  {
+    "user_id": "71204CF37D52BA18F999",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.47912593929448855
+  },
+  {
+    "user_id": "71204CF37D52BA18F999",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4911720512196216
+  },
+  {
+    "user_id": "71204CF37D52BA18F999",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.5186511804016662
+  },
+  {
+    "user_id": "71204CF37D52BA18F999",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.47912593929448855
+  },
+  {
+    "user_id": "79BF4708F32227B238A0",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "79BF4708F32227B238A0",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "79BF4708F32227B238A0",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.39806284658828084
+  },
+  {
+    "user_id": "79BF4708F32227B238A0",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.3026024134988135
+  },
+  {
+    "user_id": "79BF4708F32227B238A0",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.39806284658828084
+  },
+  {
+    "user_id": "79BF4708F32227B238A0",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.39806284658828084
+  },
+  {
+    "user_id": "F5EAAFCDB1CF3B1FB2AB",
+    "method": "popularity",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.13886244387355454
+  },
+  {
+    "user_id": "F5EAAFCDB1CF3B1FB2AB",
+    "method": "cbf",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.13886244387355454
+  },
+  {
+    "user_id": "F5EAAFCDB1CF3B1FB2AB",
+    "method": "latest_buy",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.5271064966405454
+  },
+  {
+    "user_id": "F5EAAFCDB1CF3B1FB2AB",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.39092738420022166
+  },
+  {
+    "user_id": "F5EAAFCDB1CF3B1FB2AB",
+    "method": "llmrank",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.5271064966405454
+  },
+  {
+    "user_id": "F5EAAFCDB1CF3B1FB2AB",
+    "method": "candidate_order_first10",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.5271064966405454
+  },
+  {
+    "user_id": "D2C337549295AA89DE09",
+    "method": "popularity",
+    "relevant_count": 12,
+    "ndcg_at_10": 0.3628869103342175
+  },
+  {
+    "user_id": "D2C337549295AA89DE09",
+    "method": "cbf",
+    "relevant_count": 12,
+    "ndcg_at_10": 0.3589542101716347
+  },
+  {
+    "user_id": "D2C337549295AA89DE09",
+    "method": "latest_buy",
+    "relevant_count": 12,
+    "ndcg_at_10": 0.6994739030813919
+  },
+  {
+    "user_id": "D2C337549295AA89DE09",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 12,
+    "ndcg_at_10": 0.44903378752009243
+  },
+  {
+    "user_id": "D2C337549295AA89DE09",
+    "method": "llmrank",
+    "relevant_count": 12,
+    "ndcg_at_10": 0.6994739030813919
+  },
+  {
+    "user_id": "D2C337549295AA89DE09",
+    "method": "candidate_order_first10",
+    "relevant_count": 12,
+    "ndcg_at_10": 0.6994739030813919
+  },
+  {
+    "user_id": "C68EA2DA9512A462AA5A",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "C68EA2DA9512A462AA5A",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.2622073738811406
+  },
+  {
+    "user_id": "C68EA2DA9512A462AA5A",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.4144299250118475
+  },
+  {
+    "user_id": "C68EA2DA9512A462AA5A",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.36331756126716835
+  },
+  {
+    "user_id": "C68EA2DA9512A462AA5A",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.35914753008966527
+  },
+  {
+    "user_id": "C68EA2DA9512A462AA5A",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.4144299250118475
+  },
+  {
+    "user_id": "0B3A7EA0A858F0DD1A8C",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.9134015924715543
+  },
+  {
+    "user_id": "0B3A7EA0A858F0DD1A8C",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "0B3A7EA0A858F0DD1A8C",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.812653045383133
+  },
+  {
+    "user_id": "0B3A7EA0A858F0DD1A8C",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7720911544214064
+  },
+  {
+    "user_id": "0B3A7EA0A858F0DD1A8C",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7653606369886217
+  },
+  {
+    "user_id": "0B3A7EA0A858F0DD1A8C",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.812653045383133
+  },
+  {
+    "user_id": "0700A37223C600DD6AC9",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.21398626473452756
+  },
+  {
+    "user_id": "0700A37223C600DD6AC9",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6511857558395008
+  },
+  {
+    "user_id": "0700A37223C600DD6AC9",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.9896062251871524
+  },
+  {
+    "user_id": "0700A37223C600DD6AC9",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.9896062251871524
+  },
+  {
+    "user_id": "0700A37223C600DD6AC9",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "0700A37223C600DD6AC9",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.9896062251871524
+  },
+  {
+    "user_id": "6C1C4789795E1D5353E6",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "6C1C4789795E1D5353E6",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.55744812840856
+  },
+  {
+    "user_id": "6C1C4789795E1D5353E6",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6257049680303419
+  },
+  {
+    "user_id": "6C1C4789795E1D5353E6",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4525081529734507
+  },
+  {
+    "user_id": "6C1C4789795E1D5353E6",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6005491084563833
+  },
+  {
+    "user_id": "6C1C4789795E1D5353E6",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6257049680303419
+  },
+  {
+    "user_id": "4EB38B726E35F99EBFB6",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7653606369886217
+  },
+  {
+    "user_id": "4EB38B726E35F99EBFB6",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.49818925746641285
+  },
+  {
+    "user_id": "4EB38B726E35F99EBFB6",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7039180890341347
+  },
+  {
+    "user_id": "4EB38B726E35F99EBFB6",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.49818925746641285
+  },
+  {
+    "user_id": "4EB38B726E35F99EBFB6",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.8519590445170673
+  },
+  {
+    "user_id": "4EB38B726E35F99EBFB6",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7039180890341347
+  },
+  {
+    "user_id": "60C8068E3CA62ADCF64D",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.10699313236726378
+  },
+  {
+    "user_id": "60C8068E3CA62ADCF64D",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.14606834984270645
+  },
+  {
+    "user_id": "60C8068E3CA62ADCF64D",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "60C8068E3CA62ADCF64D",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.9896062251871524
+  },
+  {
+    "user_id": "60C8068E3CA62ADCF64D",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6548086577531307
+  },
+  {
+    "user_id": "60C8068E3CA62ADCF64D",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "8EDDADB1ECFF7D7FB693",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4525081529734507
+  },
+  {
+    "user_id": "8EDDADB1ECFF7D7FB693",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "8EDDADB1ECFF7D7FB693",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7039180890341347
+  },
+  {
+    "user_id": "8EDDADB1ECFF7D7FB693",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6713860725233041
+  },
+  {
+    "user_id": "8EDDADB1ECFF7D7FB693",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7039180890341347
+  },
+  {
+    "user_id": "8EDDADB1ECFF7D7FB693",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7039180890341347
+  },
+  {
+    "user_id": "F9774940B0AE32B4C103",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F9774940B0AE32B4C103",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F9774940B0AE32B4C103",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F9774940B0AE32B4C103",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F9774940B0AE32B4C103",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F9774940B0AE32B4C103",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "B7E79BAB00123CFAE2E2",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.45221360703148816
+  },
+  {
+    "user_id": "B7E79BAB00123CFAE2E2",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.5531464700081437
+  },
+  {
+    "user_id": "B7E79BAB00123CFAE2E2",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6739577727076379
+  },
+  {
+    "user_id": "B7E79BAB00123CFAE2E2",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6739577727076379
+  },
+  {
+    "user_id": "B7E79BAB00123CFAE2E2",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.4660026449463635
+  },
+  {
+    "user_id": "B7E79BAB00123CFAE2E2",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6739577727076379
+  },
+  {
+    "user_id": "E3854B8B91DA47B7FC08",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "E3854B8B91DA47B7FC08",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "E3854B8B91DA47B7FC08",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.4144299250118475
+  },
+  {
+    "user_id": "E3854B8B91DA47B7FC08",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.36331756126716835
+  },
+  {
+    "user_id": "E3854B8B91DA47B7FC08",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6469523342593044
+  },
+  {
+    "user_id": "E3854B8B91DA47B7FC08",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.4144299250118475
+  },
+  {
+    "user_id": "7C2EBD3C7B9CE30E2C44",
+    "method": "popularity",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.15958907712489637
+  },
+  {
+    "user_id": "7C2EBD3C7B9CE30E2C44",
+    "method": "cbf",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "7C2EBD3C7B9CE30E2C44",
+    "method": "latest_buy",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.07614334071738352
+  },
+  {
+    "user_id": "7C2EBD3C7B9CE30E2C44",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.07311683844390995
+  },
+  {
+    "user_id": "7C2EBD3C7B9CE30E2C44",
+    "method": "llmrank",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.07614334071738352
+  },
+  {
+    "user_id": "7C2EBD3C7B9CE30E2C44",
+    "method": "candidate_order_first10",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.07614334071738352
+  },
+  {
+    "user_id": "ABEB93D64BBCFEE55B29",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5135312443624667
+  },
+  {
+    "user_id": "ABEB93D64BBCFEE55B29",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.24630238874073
+  },
+  {
+    "user_id": "ABEB93D64BBCFEE55B29",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5319460297682747
+  },
+  {
+    "user_id": "ABEB93D64BBCFEE55B29",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5272750663607827
+  },
+  {
+    "user_id": "ABEB93D64BBCFEE55B29",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3903800499921017
+  },
+  {
+    "user_id": "ABEB93D64BBCFEE55B29",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5319460297682747
+  },
+  {
+    "user_id": "4797346438C80739DDFA",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5855700749881525
+  },
+  {
+    "user_id": "4797346438C80739DDFA",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6804558477306826
+  },
+  {
+    "user_id": "4797346438C80739DDFA",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6096199500078984
+  },
+  {
+    "user_id": "4797346438C80739DDFA",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6096199500078984
+  },
+  {
+    "user_id": "4797346438C80739DDFA",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.4087948353979096
+  },
+  {
+    "user_id": "4797346438C80739DDFA",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6096199500078984
+  },
+  {
+    "user_id": "2963186B0E14AF529AB2",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.123151194370365
+  },
+  {
+    "user_id": "2963186B0E14AF529AB2",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "2963186B0E14AF529AB2",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "2963186B0E14AF529AB2",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "2963186B0E14AF529AB2",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "2963186B0E14AF529AB2",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "DD4D4357A30376A08B2F",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.49055949973859936
+  },
+  {
+    "user_id": "DD4D4357A30376A08B2F",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.44615333764087994
+  },
+  {
+    "user_id": "DD4D4357A30376A08B2F",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "DD4D4357A30376A08B2F",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "DD4D4357A30376A08B2F",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.7227265726449519
+  },
+  {
+    "user_id": "DD4D4357A30376A08B2F",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "3D50E4FBCCDAB8FDFCDA",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.3026024134988135
+  },
+  {
+    "user_id": "3D50E4FBCCDAB8FDFCDA",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.1909208661789347
+  },
+  {
+    "user_id": "3D50E4FBCCDAB8FDFCDA",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.8025457472054409
+  },
+  {
+    "user_id": "3D50E4FBCCDAB8FDFCDA",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.6812024645294942
+  },
+  {
+    "user_id": "3D50E4FBCCDAB8FDFCDA",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.8922108454754891
+  },
+  {
+    "user_id": "3D50E4FBCCDAB8FDFCDA",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.8025457472054409
+  },
+  {
+    "user_id": "AB8576C285183DAFF4BF",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "AB8576C285183DAFF4BF",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.20210734650054757
+  },
+  {
+    "user_id": "AB8576C285183DAFF4BF",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4776237035032179
+  },
+  {
+    "user_id": "AB8576C285183DAFF4BF",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.37590633587120725
+  },
+  {
+    "user_id": "AB8576C285183DAFF4BF",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.14126697285982898
+  },
+  {
+    "user_id": "AB8576C285183DAFF4BF",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4776237035032179
+  },
+  {
+    "user_id": "9F004835324D86E18960",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4123144993714363
+  },
+  {
+    "user_id": "9F004835324D86E18960",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.31086582344538494
+  },
+  {
+    "user_id": "9F004835324D86E18960",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7329799437316435
+  },
+  {
+    "user_id": "9F004835324D86E18960",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7329799437316435
+  },
+  {
+    "user_id": "9F004835324D86E18960",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.22906361076190906
+  },
+  {
+    "user_id": "9F004835324D86E18960",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7329799437316435
+  },
+  {
+    "user_id": "814C9F95DD9ED81CAF29",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.34620964322385606
+  },
+  {
+    "user_id": "814C9F95DD9ED81CAF29",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "814C9F95DD9ED81CAF29",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5855700749881525
+  },
+  {
+    "user_id": "814C9F95DD9ED81CAF29",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6366824387328317
+  },
+  {
+    "user_id": "814C9F95DD9ED81CAF29",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5855700749881525
+  },
+  {
+    "user_id": "814C9F95DD9ED81CAF29",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5855700749881525
+  },
+  {
+    "user_id": "7F5C16C1B9002FB4F9C9",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.7618870795651186
+  },
+  {
+    "user_id": "7F5C16C1B9002FB4F9C9",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.7618870795651186
+  },
+  {
+    "user_id": "7F5C16C1B9002FB4F9C9",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.7751482523375256
+  },
+  {
+    "user_id": "7F5C16C1B9002FB4F9C9",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.7751482523375256
+  },
+  {
+    "user_id": "7F5C16C1B9002FB4F9C9",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5809949937791564
+  },
+  {
+    "user_id": "7F5C16C1B9002FB4F9C9",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.7751482523375256
+  },
+  {
+    "user_id": "6CDA7EC2BE3EDBBA1947",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.5729957773136274
+  },
+  {
+    "user_id": "6CDA7EC2BE3EDBBA1947",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.4973199614801841
+  },
+  {
+    "user_id": "6CDA7EC2BE3EDBBA1947",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.9068250379649666
+  },
+  {
+    "user_id": "6CDA7EC2BE3EDBBA1947",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.9068250379649666
+  },
+  {
+    "user_id": "6CDA7EC2BE3EDBBA1947",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.8495981447350542
+  },
+  {
+    "user_id": "6CDA7EC2BE3EDBBA1947",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.9068250379649666
+  },
+  {
+    "user_id": "B5739BF81101A9763D05",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "B5739BF81101A9763D05",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "B5739BF81101A9763D05",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "B5739BF81101A9763D05",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "B5739BF81101A9763D05",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.5508095940041026
+  },
+  {
+    "user_id": "B5739BF81101A9763D05",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "C582B2DBC441E43D85F3",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.8435378753444459
+  },
+  {
+    "user_id": "C582B2DBC441E43D85F3",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.8687949224876582
+  },
+  {
+    "user_id": "C582B2DBC441E43D85F3",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.830419897363192
+  },
+  {
+    "user_id": "C582B2DBC441E43D85F3",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.830419897363192
+  },
+  {
+    "user_id": "C582B2DBC441E43D85F3",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6843515475204855
+  },
+  {
+    "user_id": "C582B2DBC441E43D85F3",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.830419897363192
+  },
+  {
+    "user_id": "04638D3EA46D7D8A5C17",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "04638D3EA46D7D8A5C17",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "04638D3EA46D7D8A5C17",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7653606369886217
+  },
+  {
+    "user_id": "04638D3EA46D7D8A5C17",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7653606369886217
+  },
+  {
+    "user_id": "04638D3EA46D7D8A5C17",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "04638D3EA46D7D8A5C17",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7653606369886217
+  },
+  {
+    "user_id": "B9EE3EA1E17E923A21DE",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4632423659320675
+  },
+  {
+    "user_id": "B9EE3EA1E17E923A21DE",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "B9EE3EA1E17E923A21DE",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4632423659320675
+  },
+  {
+    "user_id": "B9EE3EA1E17E923A21DE",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4632423659320675
+  },
+  {
+    "user_id": "B9EE3EA1E17E923A21DE",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "B9EE3EA1E17E923A21DE",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4632423659320675
+  },
+  {
+    "user_id": "4CE5CB1C696609E4923A",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4CE5CB1C696609E4923A",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4CE5CB1C696609E4923A",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "4CE5CB1C696609E4923A",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "4CE5CB1C696609E4923A",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4CE5CB1C696609E4923A",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "C40482A9F6BB298D52D1",
+    "method": "popularity",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.2402521135357174
+  },
+  {
+    "user_id": "C40482A9F6BB298D52D1",
+    "method": "cbf",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "C40482A9F6BB298D52D1",
+    "method": "latest_buy",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.34304271142002485
+  },
+  {
+    "user_id": "C40482A9F6BB298D52D1",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.40888058204748884
+  },
+  {
+    "user_id": "C40482A9F6BB298D52D1",
+    "method": "llmrank",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.34304271142002485
+  },
+  {
+    "user_id": "C40482A9F6BB298D52D1",
+    "method": "candidate_order_first10",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.34304271142002485
+  },
+  {
+    "user_id": "9BEA985190560F7093C8",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.19519002499605084
+  },
+  {
+    "user_id": "9BEA985190560F7093C8",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.19519002499605084
+  },
+  {
+    "user_id": "9BEA985190560F7093C8",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7087212693585175
+  },
+  {
+    "user_id": "9BEA985190560F7093C8",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7541985434892589
+  },
+  {
+    "user_id": "9BEA985190560F7093C8",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5294362295028773
+  },
+  {
+    "user_id": "9BEA985190560F7093C8",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7087212693585175
+  },
+  {
+    "user_id": "439C4DFC35F71EBCDFAF",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.11284514134893527
+  },
+  {
+    "user_id": "439C4DFC35F71EBCDFAF",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "439C4DFC35F71EBCDFAF",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5855700749881525
+  },
+  {
+    "user_id": "439C4DFC35F71EBCDFAF",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3764290720714305
+  },
+  {
+    "user_id": "439C4DFC35F71EBCDFAF",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5585075862632192
+  },
+  {
+    "user_id": "439C4DFC35F71EBCDFAF",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5855700749881525
+  },
+  {
+    "user_id": "459630645FEECCAD965A",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.7809509050749017
+  },
+  {
+    "user_id": "459630645FEECCAD965A",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.36005461457723403
+  },
+  {
+    "user_id": "459630645FEECCAD965A",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6516105520597923
+  },
+  {
+    "user_id": "459630645FEECCAD965A",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6367472797294277
+  },
+  {
+    "user_id": "459630645FEECCAD965A",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6516105520597923
+  },
+  {
+    "user_id": "459630645FEECCAD965A",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6516105520597923
+  },
+  {
+    "user_id": "F1C256835D5C38BF576C",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.43734888382569426
+  },
+  {
+    "user_id": "F1C256835D5C38BF576C",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.43734888382569426
+  },
+  {
+    "user_id": "F1C256835D5C38BF576C",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7653606369886217
+  },
+  {
+    "user_id": "F1C256835D5C38BF576C",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7653606369886217
+  },
+  {
+    "user_id": "F1C256835D5C38BF576C",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.8710785440003369
+  },
+  {
+    "user_id": "F1C256835D5C38BF576C",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7653606369886217
+  },
+  {
+    "user_id": "F1930D8B768A1F717C2A",
+    "method": "popularity",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.3507942974028176
+  },
+  {
+    "user_id": "F1930D8B768A1F717C2A",
+    "method": "cbf",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.3335840124774403
+  },
+  {
+    "user_id": "F1930D8B768A1F717C2A",
+    "method": "latest_buy",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.4968460141484392
+  },
+  {
+    "user_id": "F1930D8B768A1F717C2A",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.4637282884073714
+  },
+  {
+    "user_id": "F1930D8B768A1F717C2A",
+    "method": "llmrank",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.45555739486886926
+  },
+  {
+    "user_id": "F1930D8B768A1F717C2A",
+    "method": "candidate_order_first10",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.4968460141484392
+  },
+  {
+    "user_id": "4113D891F176FEB3D411",
+    "method": "popularity",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4113D891F176FEB3D411",
+    "method": "cbf",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4113D891F176FEB3D411",
+    "method": "latest_buy",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4113D891F176FEB3D411",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4113D891F176FEB3D411",
+    "method": "llmrank",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4113D891F176FEB3D411",
+    "method": "candidate_order_first10",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "9FF008A9EDE6082063CD",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.3044671974905181
+  },
+  {
+    "user_id": "9FF008A9EDE6082063CD",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "9FF008A9EDE6082063CD",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6105456988825855
+  },
+  {
+    "user_id": "9FF008A9EDE6082063CD",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "9FF008A9EDE6082063CD",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.38268031849431083
+  },
+  {
+    "user_id": "9FF008A9EDE6082063CD",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6105456988825855
+  },
+  {
+    "user_id": "F2D0B651AAC58D09D5EE",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.13743816645714543
+  },
+  {
+    "user_id": "F2D0B651AAC58D09D5EE",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F2D0B651AAC58D09D5EE",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.10633668103022986
+  },
+  {
+    "user_id": "F2D0B651AAC58D09D5EE",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.10633668103022986
+  },
+  {
+    "user_id": "F2D0B651AAC58D09D5EE",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.09162544430476362
+  },
+  {
+    "user_id": "F2D0B651AAC58D09D5EE",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.10633668103022986
+  },
+  {
+    "user_id": "86EA12B95AE5E74F503D",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "86EA12B95AE5E74F503D",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "86EA12B95AE5E74F503D",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6257049680303419
+  },
+  {
+    "user_id": "86EA12B95AE5E74F503D",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6508205185601091
+  },
+  {
+    "user_id": "86EA12B95AE5E74F503D",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6257049680303419
+  },
+  {
+    "user_id": "86EA12B95AE5E74F503D",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6257049680303419
+  },
+  {
+    "user_id": "02FC917BEA36954EF2F0",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "02FC917BEA36954EF2F0",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "02FC917BEA36954EF2F0",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6364391809889587
+  },
+  {
+    "user_id": "02FC917BEA36954EF2F0",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4632423659320675
+  },
+  {
+    "user_id": "02FC917BEA36954EF2F0",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6364391809889587
+  },
+  {
+    "user_id": "02FC917BEA36954EF2F0",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6364391809889587
+  },
+  {
+    "user_id": "B97E12D7D0C7FCA99B74",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "B97E12D7D0C7FCA99B74",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "B97E12D7D0C7FCA99B74",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.24630238874073
+  },
+  {
+    "user_id": "B97E12D7D0C7FCA99B74",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.24630238874073
+  },
+  {
+    "user_id": "B97E12D7D0C7FCA99B74",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.13012668333070054
+  },
+  {
+    "user_id": "B97E12D7D0C7FCA99B74",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.24630238874073
+  },
+  {
+    "user_id": "8014FC7FABE228240836",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "8014FC7FABE228240836",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "8014FC7FABE228240836",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "8014FC7FABE228240836",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "8014FC7FABE228240836",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "8014FC7FABE228240836",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "721E87AF36C1C0B90477",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.3068980162565852
+  },
+  {
+    "user_id": "721E87AF36C1C0B90477",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "721E87AF36C1C0B90477",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.6144748978294176
+  },
+  {
+    "user_id": "721E87AF36C1C0B90477",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4628929736811334
+  },
+  {
+    "user_id": "721E87AF36C1C0B90477",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7041249493150388
+  },
+  {
+    "user_id": "721E87AF36C1C0B90477",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.6144748978294176
+  },
+  {
+    "user_id": "26080E3749E1F394D218",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3903800499921017
+  },
+  {
+    "user_id": "26080E3749E1F394D218",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.24630238874073
+  },
+  {
+    "user_id": "26080E3749E1F394D218",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5078961547485289
+  },
+  {
+    "user_id": "26080E3749E1F394D218",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.19519002499605084
+  },
+  {
+    "user_id": "26080E3749E1F394D218",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7495275800817669
+  },
+  {
+    "user_id": "26080E3749E1F394D218",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5078961547485289
+  },
+  {
+    "user_id": "3B5EED51E19461C1FAFE",
+    "method": "popularity",
+    "relevant_count": 14,
+    "ndcg_at_10": 0.07336392209936005
+  },
+  {
+    "user_id": "3B5EED51E19461C1FAFE",
+    "method": "cbf",
+    "relevant_count": 14,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "3B5EED51E19461C1FAFE",
+    "method": "latest_buy",
+    "relevant_count": 14,
+    "ndcg_at_10": 0.8263333286520081
+  },
+  {
+    "user_id": "3B5EED51E19461C1FAFE",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 14,
+    "ndcg_at_10": 0.914856882358379
+  },
+  {
+    "user_id": "3B5EED51E19461C1FAFE",
+    "method": "llmrank",
+    "relevant_count": 14,
+    "ndcg_at_10": 0.61886564587798
+  },
+  {
+    "user_id": "3B5EED51E19461C1FAFE",
+    "method": "candidate_order_first10",
+    "relevant_count": 14,
+    "ndcg_at_10": 0.8263333286520081
+  },
+  {
+    "user_id": "A6AB9B0FCD458796E6D3",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.6340977503655276
+  },
+  {
+    "user_id": "A6AB9B0FCD458796E6D3",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.40249126775014854
+  },
+  {
+    "user_id": "A6AB9B0FCD458796E6D3",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4059779482254628
+  },
+  {
+    "user_id": "A6AB9B0FCD458796E6D3",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4269034831500394
+  },
+  {
+    "user_id": "A6AB9B0FCD458796E6D3",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.38121301394452073
+  },
+  {
+    "user_id": "A6AB9B0FCD458796E6D3",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4059779482254628
+  },
+  {
+    "user_id": "F36CC223D2F279EACC09",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5413996682199069
+  },
+  {
+    "user_id": "F36CC223D2F279EACC09",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3973220069685352
+  },
+  {
+    "user_id": "F36CC223D2F279EACC09",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6380228380792293
+  },
+  {
+    "user_id": "F36CC223D2F279EACC09",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.43118636071535105
+  },
+  {
+    "user_id": "F36CC223D2F279EACC09",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.369453583111095
+  },
+  {
+    "user_id": "F36CC223D2F279EACC09",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6380228380792293
+  },
+  {
+    "user_id": "9D333E54A9D71E23C093",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.19519002499605084
+  },
+  {
+    "user_id": "9D333E54A9D71E23C093",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.25657228426720274
+  },
+  {
+    "user_id": "9D333E54A9D71E23C093",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.787702056960637
+  },
+  {
+    "user_id": "9D333E54A9D71E23C093",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5143371794949736
+  },
+  {
+    "user_id": "9D333E54A9D71E23C093",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7095272044910244
+  },
+  {
+    "user_id": "9D333E54A9D71E23C093",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.787702056960637
+  },
+  {
+    "user_id": "387AF0320C4C172A0270",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "387AF0320C4C172A0270",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "387AF0320C4C172A0270",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.5618719605998085
+  },
+  {
+    "user_id": "387AF0320C4C172A0270",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.36650177721905447
+  },
+  {
+    "user_id": "387AF0320C4C172A0270",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.5618719605998085
+  },
+  {
+    "user_id": "387AF0320C4C172A0270",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.5618719605998085
+  },
+  {
+    "user_id": "14B541DCDCA0402DCA5F",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "14B541DCDCA0402DCA5F",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.39106560501896365
+  },
+  {
+    "user_id": "14B541DCDCA0402DCA5F",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.49818925746641285
+  },
+  {
+    "user_id": "14B541DCDCA0402DCA5F",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.5307212739772434
+  },
+  {
+    "user_id": "14B541DCDCA0402DCA5F",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "14B541DCDCA0402DCA5F",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.49818925746641285
+  },
+  {
+    "user_id": "3EE99D8688412CB21722",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.38356636737133565
+  },
+  {
+    "user_id": "3EE99D8688412CB21722",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.5344990410103657
+  },
+  {
+    "user_id": "3EE99D8688412CB21722",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.639945385422766
+  },
+  {
+    "user_id": "3EE99D8688412CB21722",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6843515475204855
+  },
+  {
+    "user_id": "3EE99D8688412CB21722",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6892158713168092
+  },
+  {
+    "user_id": "3EE99D8688412CB21722",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.639945385422766
+  },
+  {
+    "user_id": "332E6C05E6FFCEA73924",
+    "method": "popularity",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.3133940658859805
+  },
+  {
+    "user_id": "332E6C05E6FFCEA73924",
+    "method": "cbf",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.14829723057014912
+  },
+  {
+    "user_id": "332E6C05E6FFCEA73924",
+    "method": "latest_buy",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.23922526118912799
+  },
+  {
+    "user_id": "332E6C05E6FFCEA73924",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.32597358003346427
+  },
+  {
+    "user_id": "332E6C05E6FFCEA73924",
+    "method": "llmrank",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.2601000397495698
+  },
+  {
+    "user_id": "332E6C05E6FFCEA73924",
+    "method": "candidate_order_first10",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.23922526118912799
+  },
+  {
+    "user_id": "DC8A0C0B5EF9DED093E4",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "DC8A0C0B5EF9DED093E4",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "DC8A0C0B5EF9DED093E4",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "DC8A0C0B5EF9DED093E4",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "DC8A0C0B5EF9DED093E4",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "DC8A0C0B5EF9DED093E4",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "60AF2589D95B2E61A276",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "60AF2589D95B2E61A276",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "60AF2589D95B2E61A276",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "60AF2589D95B2E61A276",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "60AF2589D95B2E61A276",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.20210734650054757
+  },
+  {
+    "user_id": "60AF2589D95B2E61A276",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "581382FD0FFFE100E46D",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.431733884398313
+  },
+  {
+    "user_id": "581382FD0FFFE100E46D",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "581382FD0FFFE100E46D",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "581382FD0FFFE100E46D",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "581382FD0FFFE100E46D",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "581382FD0FFFE100E46D",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "9D0A346B5799578A6FA6",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.7653606369886217
+  },
+  {
+    "user_id": "9D0A346B5799578A6FA6",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "9D0A346B5799578A6FA6",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.41618115554873086
+  },
+  {
+    "user_id": "9D0A346B5799578A6FA6",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.41618115554873086
+  },
+  {
+    "user_id": "9D0A346B5799578A6FA6",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4367467095119258
+  },
+  {
+    "user_id": "9D0A346B5799578A6FA6",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.41618115554873086
+  },
+  {
+    "user_id": "2028F7ED4AA4D44C2898",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.30411705878024947
+  },
+  {
+    "user_id": "2028F7ED4AA4D44C2898",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.20324958761397832
+  },
+  {
+    "user_id": "2028F7ED4AA4D44C2898",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5600175529401203
+  },
+  {
+    "user_id": "2028F7ED4AA4D44C2898",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.48615927989914914
+  },
+  {
+    "user_id": "2028F7ED4AA4D44C2898",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.36923127105364145
+  },
+  {
+    "user_id": "2028F7ED4AA4D44C2898",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5600175529401203
+  },
+  {
+    "user_id": "0D03B917EC998B5F64CE",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "0D03B917EC998B5F64CE",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "0D03B917EC998B5F64CE",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.43734888382569426
+  },
+  {
+    "user_id": "0D03B917EC998B5F64CE",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.43734888382569426
+  },
+  {
+    "user_id": "0D03B917EC998B5F64CE",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.1480409554829326
+  },
+  {
+    "user_id": "0D03B917EC998B5F64CE",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.43734888382569426
+  },
+  {
+    "user_id": "5ECE17AD54C29353F0FB",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.10209739512291163
+  },
+  {
+    "user_id": "5ECE17AD54C29353F0FB",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.16958010263680806
+  },
+  {
+    "user_id": "5ECE17AD54C29353F0FB",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.21109268758922906
+  },
+  {
+    "user_id": "5ECE17AD54C29353F0FB",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "5ECE17AD54C29353F0FB",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.21109268758922906
+  },
+  {
+    "user_id": "5ECE17AD54C29353F0FB",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.21109268758922906
+  },
+  {
+    "user_id": "AAB26C5B8F022A621B22",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.11751610475642714
+  },
+  {
+    "user_id": "AAB26C5B8F022A621B22",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.16812753627111746
+  },
+  {
+    "user_id": "AAB26C5B8F022A621B22",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6980646980039836
+  },
+  {
+    "user_id": "AAB26C5B8F022A621B22",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9052181617170639
+  },
+  {
+    "user_id": "AAB26C5B8F022A621B22",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.544556608342548
+  },
+  {
+    "user_id": "AAB26C5B8F022A621B22",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6980646980039836
+  },
+  {
+    "user_id": "0D1292675362E0B3B530",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.6972209191347376
+  },
+  {
+    "user_id": "0D1292675362E0B3B530",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.3897233752935702
+  },
+  {
+    "user_id": "0D1292675362E0B3B530",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.47271620530242126
+  },
+  {
+    "user_id": "0D1292675362E0B3B530",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.5326726851459417
+  },
+  {
+    "user_id": "0D1292675362E0B3B530",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.27976433801846934
+  },
+  {
+    "user_id": "0D1292675362E0B3B530",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.47271620530242126
+  },
+  {
+    "user_id": "E941071AAAC53CC22D62",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "E941071AAAC53CC22D62",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "E941071AAAC53CC22D62",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "E941071AAAC53CC22D62",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "E941071AAAC53CC22D62",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "E941071AAAC53CC22D62",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "7662CDDCDC066DBFE1E1",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.11305340175787204
+  },
+  {
+    "user_id": "7662CDDCDC066DBFE1E1",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "7662CDDCDC066DBFE1E1",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6843515475204855
+  },
+  {
+    "user_id": "7662CDDCDC066DBFE1E1",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.5147714448836774
+  },
+  {
+    "user_id": "7662CDDCDC066DBFE1E1",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.5043776700708298
+  },
+  {
+    "user_id": "7662CDDCDC066DBFE1E1",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6843515475204855
+  },
+  {
+    "user_id": "6BEF836BC29243CA8D74",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.19519002499605084
+  },
+  {
+    "user_id": "6BEF836BC29243CA8D74",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "6BEF836BC29243CA8D74",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6366824387328317
+  },
+  {
+    "user_id": "6BEF836BC29243CA8D74",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6366824387328317
+  },
+  {
+    "user_id": "6BEF836BC29243CA8D74",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5855700749881525
+  },
+  {
+    "user_id": "6BEF836BC29243CA8D74",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6366824387328317
+  },
+  {
+    "user_id": "36C550C370BC6855B046",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.23386470445736623
+  },
+  {
+    "user_id": "36C550C370BC6855B046",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "36C550C370BC6855B046",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.22004653412513583
+  },
+  {
+    "user_id": "36C550C370BC6855B046",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.22004653412513583
+  },
+  {
+    "user_id": "36C550C370BC6855B046",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "36C550C370BC6855B046",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.22004653412513583
+  },
+  {
+    "user_id": "3B1619C2F1C3B4CC8ED0",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.11305340175787204
+  },
+  {
+    "user_id": "3B1619C2F1C3B4CC8ED0",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "3B1619C2F1C3B4CC8ED0",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.4703652827859579
+  },
+  {
+    "user_id": "3B1619C2F1C3B4CC8ED0",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.5087403079104241
+  },
+  {
+    "user_id": "3B1619C2F1C3B4CC8ED0",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.4703652827859579
+  },
+  {
+    "user_id": "3B1619C2F1C3B4CC8ED0",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.4703652827859579
+  },
+  {
+    "user_id": "820E1B70929E5565205D",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.09162544430476362
+  },
+  {
+    "user_id": "820E1B70929E5565205D",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "820E1B70929E5565205D",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.09791292534996782
+  },
+  {
+    "user_id": "820E1B70929E5565205D",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.09162544430476362
+  },
+  {
+    "user_id": "820E1B70929E5565205D",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.09791292534996782
+  },
+  {
+    "user_id": "820E1B70929E5565205D",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.09791292534996782
+  },
+  {
+    "user_id": "07354A9559BA4D335C20",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "07354A9559BA4D335C20",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "07354A9559BA4D335C20",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "07354A9559BA4D335C20",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "07354A9559BA4D335C20",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.9060254355346823
+  },
+  {
+    "user_id": "07354A9559BA4D335C20",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "AD44020FCDBA59233E9E",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "AD44020FCDBA59233E9E",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "AD44020FCDBA59233E9E",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.34870224750355494
+  },
+  {
+    "user_id": "AD44020FCDBA59233E9E",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.3379680345449381
+  },
+  {
+    "user_id": "AD44020FCDBA59233E9E",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.38364913903790027
+  },
+  {
+    "user_id": "AD44020FCDBA59233E9E",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.34870224750355494
+  },
+  {
+    "user_id": "F0997006A65B9D5894E6",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.17342765698823948
+  },
+  {
+    "user_id": "F0997006A65B9D5894E6",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F0997006A65B9D5894E6",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4639590352498408
+  },
+  {
+    "user_id": "F0997006A65B9D5894E6",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.3727892582642587
+  },
+  {
+    "user_id": "F0997006A65B9D5894E6",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.44830398990253034
+  },
+  {
+    "user_id": "F0997006A65B9D5894E6",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4639590352498408
+  },
+  {
+    "user_id": "03B534C0011482D3C1C4",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.13012668333070054
+  },
+  {
+    "user_id": "03B534C0011482D3C1C4",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "03B534C0011482D3C1C4",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5294362295028773
+  },
+  {
+    "user_id": "03B534C0011482D3C1C4",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5294362295028773
+  },
+  {
+    "user_id": "03B534C0011482D3C1C4",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.2476427880871277
+  },
+  {
+    "user_id": "03B534C0011482D3C1C4",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5294362295028773
+  },
+  {
+    "user_id": "3ED911BF9A4545BF9C15",
+    "method": "popularity",
+    "relevant_count": 17,
+    "ndcg_at_10": 0.2973694836145356
+  },
+  {
+    "user_id": "3ED911BF9A4545BF9C15",
+    "method": "cbf",
+    "relevant_count": 17,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "3ED911BF9A4545BF9C15",
+    "method": "latest_buy",
+    "relevant_count": 17,
+    "ndcg_at_10": 0.5618918191694954
+  },
+  {
+    "user_id": "3ED911BF9A4545BF9C15",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 17,
+    "ndcg_at_10": 0.3312392961638527
+  },
+  {
+    "user_id": "3ED911BF9A4545BF9C15",
+    "method": "llmrank",
+    "relevant_count": 17,
+    "ndcg_at_10": 0.5618918191694954
+  },
+  {
+    "user_id": "3ED911BF9A4545BF9C15",
+    "method": "candidate_order_first10",
+    "relevant_count": 17,
+    "ndcg_at_10": 0.5618918191694954
+  },
+  {
+    "user_id": "E6D47D738DE7C89E3C20",
+    "method": "popularity",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.28952298823485745
+  },
+  {
+    "user_id": "E6D47D738DE7C89E3C20",
+    "method": "cbf",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.13886244387355454
+  },
+  {
+    "user_id": "E6D47D738DE7C89E3C20",
+    "method": "latest_buy",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.7534494445524138
+  },
+  {
+    "user_id": "E6D47D738DE7C89E3C20",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.6371130896657825
+  },
+  {
+    "user_id": "E6D47D738DE7C89E3C20",
+    "method": "llmrank",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.7534494445524138
+  },
+  {
+    "user_id": "E6D47D738DE7C89E3C20",
+    "method": "candidate_order_first10",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.7534494445524138
+  },
+  {
+    "user_id": "BBA29ACF7075212C2866",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3299018301896696
+  },
+  {
+    "user_id": "BBA29ACF7075212C2866",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.2826335043946801
+  },
+  {
+    "user_id": "BBA29ACF7075212C2866",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.8539316501572937
+  },
+  {
+    "user_id": "BBA29ACF7075212C2866",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.8435378753444459
+  },
+  {
+    "user_id": "BBA29ACF7075212C2866",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.7227265726449519
+  },
+  {
+    "user_id": "BBA29ACF7075212C2866",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.8539316501572937
+  },
+  {
+    "user_id": "0FFE9146E34227E2D2D2",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.49394517682785766
+  },
+  {
+    "user_id": "0FFE9146E34227E2D2D2",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.2811463015585058
+  },
+  {
+    "user_id": "0FFE9146E34227E2D2D2",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6595629128335778
+  },
+  {
+    "user_id": "0FFE9146E34227E2D2D2",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6595629128335778
+  },
+  {
+    "user_id": "0FFE9146E34227E2D2D2",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.715696758318853
+  },
+  {
+    "user_id": "0FFE9146E34227E2D2D2",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6595629128335778
+  },
+  {
+    "user_id": "C050B7FA0C8EB52B07B8",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "C050B7FA0C8EB52B07B8",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "C050B7FA0C8EB52B07B8",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "C050B7FA0C8EB52B07B8",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.16716045496620227
+  },
+  {
+    "user_id": "C050B7FA0C8EB52B07B8",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.14126697285982898
+  },
+  {
+    "user_id": "C050B7FA0C8EB52B07B8",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "076A6D70C8E03BA70C03",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.4599715079731103
+  },
+  {
+    "user_id": "076A6D70C8E03BA70C03",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.21398626473452756
+  },
+  {
+    "user_id": "076A6D70C8E03BA70C03",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.32097939710179135
+  },
+  {
+    "user_id": "076A6D70C8E03BA70C03",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3120255505658846
+  },
+  {
+    "user_id": "076A6D70C8E03BA70C03",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.5946590549605647
+  },
+  {
+    "user_id": "076A6D70C8E03BA70C03",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.32097939710179135
+  },
+  {
+    "user_id": "AFA70DC9566646F0D9D5",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.44830398990253034
+  },
+  {
+    "user_id": "AFA70DC9566646F0D9D5",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.2918104499436024
+  },
+  {
+    "user_id": "AFA70DC9566646F0D9D5",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7899917627398735
+  },
+  {
+    "user_id": "AFA70DC9566646F0D9D5",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7709363892380909
+  },
+  {
+    "user_id": "AFA70DC9566646F0D9D5",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.42924861640074785
+  },
+  {
+    "user_id": "AFA70DC9566646F0D9D5",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7899917627398735
+  },
+  {
+    "user_id": "348F849653C841B12879",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "348F849653C841B12879",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.2811463015585058
+  },
+  {
+    "user_id": "348F849653C841B12879",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5855700749881525
+  },
+  {
+    "user_id": "348F849653C841B12879",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.44149241373678083
+  },
+  {
+    "user_id": "348F849653C841B12879",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3903800499921017
+  },
+  {
+    "user_id": "348F849653C841B12879",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5855700749881525
+  },
+  {
+    "user_id": "70C9734832A390690651",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.123151194370365
+  },
+  {
+    "user_id": "70C9734832A390690651",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.13012668333070054
+  },
+  {
+    "user_id": "70C9734832A390690651",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5805485932475565
+  },
+  {
+    "user_id": "70C9734832A390690651",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5805485932475565
+  },
+  {
+    "user_id": "70C9734832A390690651",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3973220069685352
+  },
+  {
+    "user_id": "70C9734832A390690651",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5805485932475565
+  },
+  {
+    "user_id": "9E72742B999974C71D4A",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.1909208661789347
+  },
+  {
+    "user_id": "9E72742B999974C71D4A",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.1909208661789347
+  },
+  {
+    "user_id": "9E72742B999974C71D4A",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.2820132694023928
+  },
+  {
+    "user_id": "9E72742B999974C71D4A",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.2820132694023928
+  },
+  {
+    "user_id": "9E72742B999974C71D4A",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.4935232796777482
+  },
+  {
+    "user_id": "9E72742B999974C71D4A",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.2820132694023928
+  },
+  {
+    "user_id": "F026F84A0387B1510C2D",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.14126697285982898
+  },
+  {
+    "user_id": "F026F84A0387B1510C2D",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "F026F84A0387B1510C2D",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "F026F84A0387B1510C2D",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "F026F84A0387B1510C2D",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.16716045496620227
+  },
+  {
+    "user_id": "F026F84A0387B1510C2D",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "6D125168DE57931BD8C2",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4123144993714363
+  },
+  {
+    "user_id": "6D125168DE57931BD8C2",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.5857421563596759
+  },
+  {
+    "user_id": "6D125168DE57931BD8C2",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7349468987069969
+  },
+  {
+    "user_id": "6D125168DE57931BD8C2",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7349468987069969
+  },
+  {
+    "user_id": "6D125168DE57931BD8C2",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4911720512196216
+  },
+  {
+    "user_id": "6D125168DE57931BD8C2",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.7349468987069969
+  },
+  {
+    "user_id": "EFF4793FBC032B8F627A",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.11284514134893527
+  },
+  {
+    "user_id": "EFF4793FBC032B8F627A",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.25657228426720274
+  },
+  {
+    "user_id": "EFF4793FBC032B8F627A",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.123151194370365
+  },
+  {
+    "user_id": "EFF4793FBC032B8F627A",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.16812753627111746
+  },
+  {
+    "user_id": "EFF4793FBC032B8F627A",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "EFF4793FBC032B8F627A",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.123151194370365
+  },
+  {
+    "user_id": "06B37AA5E36F5C6E0709",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.17342765698823948
+  },
+  {
+    "user_id": "06B37AA5E36F5C6E0709",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.11838279295536293
+  },
+  {
+    "user_id": "06B37AA5E36F5C6E0709",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.07945707943276742
+  },
+  {
+    "user_id": "06B37AA5E36F5C6E0709",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.27134058233820724
+  },
+  {
+    "user_id": "06B37AA5E36F5C6E0709",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.07945707943276742
+  },
+  {
+    "user_id": "06B37AA5E36F5C6E0709",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.07945707943276742
+  },
+  {
+    "user_id": "EC471B7939B610052CF9",
+    "method": "popularity",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.07839826897867533
+  },
+  {
+    "user_id": "EC471B7939B610052CF9",
+    "method": "cbf",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "EC471B7939B610052CF9",
+    "method": "latest_buy",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.7097402150304354
+  },
+  {
+    "user_id": "EC471B7939B610052CF9",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.6809047493604335
+  },
+  {
+    "user_id": "EC471B7939B610052CF9",
+    "method": "llmrank",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.7097402150304354
+  },
+  {
+    "user_id": "EC471B7939B610052CF9",
+    "method": "candidate_order_first10",
+    "relevant_count": 15,
+    "ndcg_at_10": 0.7097402150304354
+  },
+  {
+    "user_id": "4BE534987A4610AB5365",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4BE534987A4610AB5365",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4BE534987A4610AB5365",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "4BE534987A4610AB5365",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "4BE534987A4610AB5365",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4BE534987A4610AB5365",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "8C77405F96654C574E19",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.21398626473452756
+  },
+  {
+    "user_id": "8C77405F96654C574E19",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.21398626473452756
+  },
+  {
+    "user_id": "8C77405F96654C574E19",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3391602052736161
+  },
+  {
+    "user_id": "8C77405F96654C574E19",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3391602052736161
+  },
+  {
+    "user_id": "8C77405F96654C574E19",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3391602052736161
+  },
+  {
+    "user_id": "8C77405F96654C574E19",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3391602052736161
+  },
+  {
+    "user_id": "5B9A8BE700326C3F2018",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.24630238874073
+  },
+  {
+    "user_id": "5B9A8BE700326C3F2018",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3853585682515056
+  },
+  {
+    "user_id": "5B9A8BE700326C3F2018",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5272750663607827
+  },
+  {
+    "user_id": "5B9A8BE700326C3F2018",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5855700749881525
+  },
+  {
+    "user_id": "5B9A8BE700326C3F2018",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.787702056960637
+  },
+  {
+    "user_id": "5B9A8BE700326C3F2018",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5272750663607827
+  },
+  {
+    "user_id": "FF0B72D7BAD1F1EF1047",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.1480409554829326
+  },
+  {
+    "user_id": "FF0B72D7BAD1F1EF1047",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "FF0B72D7BAD1F1EF1047",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "FF0B72D7BAD1F1EF1047",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "FF0B72D7BAD1F1EF1047",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "FF0B72D7BAD1F1EF1047",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "D9802F2D0B02E978B1EC",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "D9802F2D0B02E978B1EC",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "D9802F2D0B02E978B1EC",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "D9802F2D0B02E978B1EC",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.16716045496620227
+  },
+  {
+    "user_id": "D9802F2D0B02E978B1EC",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.18154179253735267
+  },
+  {
+    "user_id": "D9802F2D0B02E978B1EC",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "9A9C0C7840F62D466819",
+    "method": "popularity",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "9A9C0C7840F62D466819",
+    "method": "cbf",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "9A9C0C7840F62D466819",
+    "method": "latest_buy",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.676242778189252
+  },
+  {
+    "user_id": "9A9C0C7840F62D466819",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.4895581465940039
+  },
+  {
+    "user_id": "9A9C0C7840F62D466819",
+    "method": "llmrank",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.676242778189252
+  },
+  {
+    "user_id": "9A9C0C7840F62D466819",
+    "method": "candidate_order_first10",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.676242778189252
+  },
+  {
+    "user_id": "1A36F6FEA9BFEA2CAA35",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "1A36F6FEA9BFEA2CAA35",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "1A36F6FEA9BFEA2CAA35",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4441228664487979
+  },
+  {
+    "user_id": "1A36F6FEA9BFEA2CAA35",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.38364913903790027
+  },
+  {
+    "user_id": "1A36F6FEA9BFEA2CAA35",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "1A36F6FEA9BFEA2CAA35",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4441228664487979
+  },
+  {
+    "user_id": "CCBE079C66DB8F0955F1",
+    "method": "popularity",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.07336392209936005
+  },
+  {
+    "user_id": "CCBE079C66DB8F0955F1",
+    "method": "cbf",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "CCBE079C66DB8F0955F1",
+    "method": "latest_buy",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.2934556883974402
+  },
+  {
+    "user_id": "CCBE079C66DB8F0955F1",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.3589542101716347
+  },
+  {
+    "user_id": "CCBE079C66DB8F0955F1",
+    "method": "llmrank",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.2934556883974402
+  },
+  {
+    "user_id": "CCBE079C66DB8F0955F1",
+    "method": "candidate_order_first10",
+    "relevant_count": 20,
+    "ndcg_at_10": 0.2934556883974402
+  },
+  {
+    "user_id": "88936BC4349CF7DDFA13",
+    "method": "popularity",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.4742708106036134
+  },
+  {
+    "user_id": "88936BC4349CF7DDFA13",
+    "method": "cbf",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.35674803589637066
+  },
+  {
+    "user_id": "88936BC4349CF7DDFA13",
+    "method": "latest_buy",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.24540870533925296
+  },
+  {
+    "user_id": "88936BC4349CF7DDFA13",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.327150076374742
+  },
+  {
+    "user_id": "88936BC4349CF7DDFA13",
+    "method": "llmrank",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.23922526118912799
+  },
+  {
+    "user_id": "88936BC4349CF7DDFA13",
+    "method": "candidate_order_first10",
+    "relevant_count": 9,
+    "ndcg_at_10": 0.24540870533925296
+  },
+  {
+    "user_id": "D424F882913F4B2F0DD8",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7668091220635322
+  },
+  {
+    "user_id": "D424F882913F4B2F0DD8",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.3973220069685352
+  },
+  {
+    "user_id": "D424F882913F4B2F0DD8",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9828920819566879
+  },
+  {
+    "user_id": "D424F882913F4B2F0DD8",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.8927537907700456
+  },
+  {
+    "user_id": "D424F882913F4B2F0DD8",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.7668091220635322
+  },
+  {
+    "user_id": "D424F882913F4B2F0DD8",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9828920819566879
+  },
+  {
+    "user_id": "35352C1E3739FEEB3B92",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4441228664487979
+  },
+  {
+    "user_id": "35352C1E3739FEEB3B92",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.20210734650054757
+  },
+  {
+    "user_id": "35352C1E3739FEEB3B92",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "35352C1E3739FEEB3B92",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "35352C1E3739FEEB3B92",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.34337431936037655
+  },
+  {
+    "user_id": "35352C1E3739FEEB3B92",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "D36B38DFF99A0D5581CF",
+    "method": "popularity",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.33013764944712026
+  },
+  {
+    "user_id": "D36B38DFF99A0D5581CF",
+    "method": "cbf",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.3589542101716347
+  },
+  {
+    "user_id": "D36B38DFF99A0D5581CF",
+    "method": "latest_buy",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.6216966993238303
+  },
+  {
+    "user_id": "D36B38DFF99A0D5581CF",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.4480300279758384
+  },
+  {
+    "user_id": "D36B38DFF99A0D5581CF",
+    "method": "llmrank",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.6216966993238303
+  },
+  {
+    "user_id": "D36B38DFF99A0D5581CF",
+    "method": "candidate_order_first10",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.6216966993238303
+  },
+  {
+    "user_id": "2BE310994A289D1E0EBD",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "2BE310994A289D1E0EBD",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "2BE310994A289D1E0EBD",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "2BE310994A289D1E0EBD",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "2BE310994A289D1E0EBD",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "2BE310994A289D1E0EBD",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "739E13D7C55A3C3759B5",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.6436579276931672
+  },
+  {
+    "user_id": "739E13D7C55A3C3759B5",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.8048099750039491
+  },
+  {
+    "user_id": "739E13D7C55A3C3759B5",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.8318724637288826
+  },
+  {
+    "user_id": "739E13D7C55A3C3759B5",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.8318724637288826
+  },
+  {
+    "user_id": "739E13D7C55A3C3759B5",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "739E13D7C55A3C3759B5",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.8318724637288826
+  },
+  {
+    "user_id": "4557F7C55ACBCBBB4901",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.2437748474873753
+  },
+  {
+    "user_id": "4557F7C55ACBCBBB4901",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.2437748474873753
+  },
+  {
+    "user_id": "4557F7C55ACBCBBB4901",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4799729543637735
+  },
+  {
+    "user_id": "4557F7C55ACBCBBB4901",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.37852427843772213
+  },
+  {
+    "user_id": "4557F7C55ACBCBBB4901",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4799729543637735
+  },
+  {
+    "user_id": "4557F7C55ACBCBBB4901",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.4799729543637735
+  },
+  {
+    "user_id": "6CEEB5A97AE146D73936",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.3152014104491349
+  },
+  {
+    "user_id": "6CEEB5A97AE146D73936",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.16716045496620227
+  },
+  {
+    "user_id": "6CEEB5A97AE146D73936",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.5723986829443736
+  },
+  {
+    "user_id": "6CEEB5A97AE146D73936",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.558226059985166
+  },
+  {
+    "user_id": "6CEEB5A97AE146D73936",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4367467095119258
+  },
+  {
+    "user_id": "6CEEB5A97AE146D73936",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.5723986829443736
+  },
+  {
+    "user_id": "C533A31465D27CA3E293",
+    "method": "popularity",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.20626588994627676
+  },
+  {
+    "user_id": "C533A31465D27CA3E293",
+    "method": "cbf",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.21078558563971428
+  },
+  {
+    "user_id": "C533A31465D27CA3E293",
+    "method": "latest_buy",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.6627647896774951
+  },
+  {
+    "user_id": "C533A31465D27CA3E293",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.6958825154185628
+  },
+  {
+    "user_id": "C533A31465D27CA3E293",
+    "method": "llmrank",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.6627647896774951
+  },
+  {
+    "user_id": "C533A31465D27CA3E293",
+    "method": "candidate_order_first10",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.6627647896774951
+  },
+  {
+    "user_id": "B36CE53CAB38385F1CFA",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.23599633571930026
+  },
+  {
+    "user_id": "B36CE53CAB38385F1CFA",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "B36CE53CAB38385F1CFA",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5294362295028773
+  },
+  {
+    "user_id": "B36CE53CAB38385F1CFA",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5585075862632192
+  },
+  {
+    "user_id": "B36CE53CAB38385F1CFA",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.11751610475642714
+  },
+  {
+    "user_id": "B36CE53CAB38385F1CFA",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5294362295028773
+  },
+  {
+    "user_id": "4B797A9521490180D856",
+    "method": "popularity",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.3340514446642156
+  },
+  {
+    "user_id": "4B797A9521490180D856",
+    "method": "cbf",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "4B797A9521490180D856",
+    "method": "latest_buy",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.3819603371583236
+  },
+  {
+    "user_id": "4B797A9521490180D856",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.46270962158308354
+  },
+  {
+    "user_id": "4B797A9521490180D856",
+    "method": "llmrank",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.3819603371583236
+  },
+  {
+    "user_id": "4B797A9521490180D856",
+    "method": "candidate_order_first10",
+    "relevant_count": 16,
+    "ndcg_at_10": 0.3819603371583236
+  },
+  {
+    "user_id": "91064AA635330752EF1E",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "91064AA635330752EF1E",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "91064AA635330752EF1E",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "91064AA635330752EF1E",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.46927872602275644
+  },
+  {
+    "user_id": "91064AA635330752EF1E",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.20210734650054757
+  },
+  {
+    "user_id": "91064AA635330752EF1E",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "9182ECC8C15CF9E13A8B",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.13120507751234178
+  },
+  {
+    "user_id": "9182ECC8C15CF9E13A8B",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.36971678359107674
+  },
+  {
+    "user_id": "9182ECC8C15CF9E13A8B",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6217937096682962
+  },
+  {
+    "user_id": "9182ECC8C15CF9E13A8B",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.49661976912920763
+  },
+  {
+    "user_id": "9182ECC8C15CF9E13A8B",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3391602052736161
+  },
+  {
+    "user_id": "9182ECC8C15CF9E13A8B",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.6217937096682962
+  },
+  {
+    "user_id": "FD9030AE2E317C78964B",
+    "method": "popularity",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.27487633291429087
+  },
+  {
+    "user_id": "FD9030AE2E317C78964B",
+    "method": "cbf",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "FD9030AE2E317C78964B",
+    "method": "latest_buy",
+    "relevant_count": 7,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "FD9030AE2E317C78964B",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 7,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "FD9030AE2E317C78964B",
+    "method": "llmrank",
+    "relevant_count": 7,
+    "ndcg_at_10": 0.38121301394452073
+  },
+  {
+    "user_id": "FD9030AE2E317C78964B",
+    "method": "candidate_order_first10",
+    "relevant_count": 7,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "E1CA005493988853A768",
+    "method": "popularity",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.1709684330790704
+  },
+  {
+    "user_id": "E1CA005493988853A768",
+    "method": "cbf",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.2529427027676571
+  },
+  {
+    "user_id": "E1CA005493988853A768",
+    "method": "latest_buy",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.6560653628579189
+  },
+  {
+    "user_id": "E1CA005493988853A768",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.6560653628579189
+  },
+  {
+    "user_id": "E1CA005493988853A768",
+    "method": "llmrank",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.3453826759873238
+  },
+  {
+    "user_id": "E1CA005493988853A768",
+    "method": "candidate_order_first10",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.6560653628579189
+  },
+  {
+    "user_id": "C77F018A60D824537ADF",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "C77F018A60D824537ADF",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "C77F018A60D824537ADF",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4367467095119258
+  },
+  {
+    "user_id": "C77F018A60D824537ADF",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.38364913903790027
+  },
+  {
+    "user_id": "C77F018A60D824537ADF",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.41618115554873086
+  },
+  {
+    "user_id": "C77F018A60D824537ADF",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4367467095119258
+  },
+  {
+    "user_id": "576AF83964526A5C1506",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.10086747116627115
+  },
+  {
+    "user_id": "576AF83964526A5C1506",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "576AF83964526A5C1506",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5493640533376876
+  },
+  {
+    "user_id": "576AF83964526A5C1506",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.45928466606630497
+  },
+  {
+    "user_id": "576AF83964526A5C1506",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.10086747116627115
+  },
+  {
+    "user_id": "576AF83964526A5C1506",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5493640533376876
+  },
+  {
+    "user_id": "A1A7955BFD86F5BA288B",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.2622073738811406
+  },
+  {
+    "user_id": "A1A7955BFD86F5BA288B",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.19519002499605084
+  },
+  {
+    "user_id": "A1A7955BFD86F5BA288B",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.36331756126716835
+  },
+  {
+    "user_id": "A1A7955BFD86F5BA288B",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.29007579773858083
+  },
+  {
+    "user_id": "A1A7955BFD86F5BA288B",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.13012668333070054
+  },
+  {
+    "user_id": "A1A7955BFD86F5BA288B",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.36331756126716835
+  },
+  {
+    "user_id": "E3AEE99C06246895F54C",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6787622294601761
+  },
+  {
+    "user_id": "E3AEE99C06246895F54C",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.5780136823717548
+  },
+  {
+    "user_id": "E3AEE99C06246895F54C",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6787622294601761
+  },
+  {
+    "user_id": "E3AEE99C06246895F54C",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6787622294601761
+  },
+  {
+    "user_id": "E3AEE99C06246895F54C",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.5726073975563163
+  },
+  {
+    "user_id": "E3AEE99C06246895F54C",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.6787622294601761
+  },
+  {
+    "user_id": "29E0EA6A77E816E717CC",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "29E0EA6A77E816E717CC",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "29E0EA6A77E816E717CC",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "29E0EA6A77E816E717CC",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "29E0EA6A77E816E717CC",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "29E0EA6A77E816E717CC",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "AA180F5EF843D6AF5153",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "AA180F5EF843D6AF5153",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "AA180F5EF843D6AF5153",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4525081529734507
+  },
+  {
+    "user_id": "AA180F5EF843D6AF5153",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4525081529734507
+  },
+  {
+    "user_id": "AA180F5EF843D6AF5153",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.3379680345449381
+  },
+  {
+    "user_id": "AA180F5EF843D6AF5153",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.4525081529734507
+  },
+  {
+    "user_id": "3565FEA9A8F73326217C",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.1480409554829326
+  },
+  {
+    "user_id": "3565FEA9A8F73326217C",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.34870224750355494
+  },
+  {
+    "user_id": "3565FEA9A8F73326217C",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "3565FEA9A8F73326217C",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "3565FEA9A8F73326217C",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.41618115554873086
+  },
+  {
+    "user_id": "3565FEA9A8F73326217C",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 1.0
+  },
+  {
+    "user_id": "BF3FF8E7110F7FE438A4",
+    "method": "popularity",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.4599715079731103
+  },
+  {
+    "user_id": "BF3FF8E7110F7FE438A4",
+    "method": "cbf",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.21398626473452756
+  },
+  {
+    "user_id": "BF3FF8E7110F7FE438A4",
+    "method": "latest_buy",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.31608365985743925
+  },
+  {
+    "user_id": "BF3FF8E7110F7FE438A4",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.21398626473452756
+  },
+  {
+    "user_id": "BF3FF8E7110F7FE438A4",
+    "method": "llmrank",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.3753127131864053
+  },
+  {
+    "user_id": "BF3FF8E7110F7FE438A4",
+    "method": "candidate_order_first10",
+    "relevant_count": 5,
+    "ndcg_at_10": 0.31608365985743925
+  },
+  {
+    "user_id": "4A530A05782BBF9633C7",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9447176050778178
+  },
+  {
+    "user_id": "4A530A05782BBF9633C7",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.787702056960637
+  },
+  {
+    "user_id": "4A530A05782BBF9633C7",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9558295932317544
+  },
+  {
+    "user_id": "4A530A05782BBF9633C7",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9558295932317544
+  },
+  {
+    "user_id": "4A530A05782BBF9633C7",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.8318724637288826
+  },
+  {
+    "user_id": "4A530A05782BBF9633C7",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.9558295932317544
+  },
+  {
+    "user_id": "735CBC44878FC2BE932F",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.369453583111095
+  },
+  {
+    "user_id": "735CBC44878FC2BE932F",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.24630238874073
+  },
+  {
+    "user_id": "735CBC44878FC2BE932F",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5078961547485289
+  },
+  {
+    "user_id": "735CBC44878FC2BE932F",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.369453583111095
+  },
+  {
+    "user_id": "735CBC44878FC2BE932F",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5078961547485289
+  },
+  {
+    "user_id": "735CBC44878FC2BE932F",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5078961547485289
+  },
+  {
+    "user_id": "0BD8FEFC8A262757D705",
+    "method": "popularity",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.09546043308946735
+  },
+  {
+    "user_id": "0BD8FEFC8A262757D705",
+    "method": "cbf",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.10778915452451095
+  },
+  {
+    "user_id": "0BD8FEFC8A262757D705",
+    "method": "latest_buy",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.4725458388387121
+  },
+  {
+    "user_id": "0BD8FEFC8A262757D705",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.527454161161288
+  },
+  {
+    "user_id": "0BD8FEFC8A262757D705",
+    "method": "llmrank",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.5287749092412668
+  },
+  {
+    "user_id": "0BD8FEFC8A262757D705",
+    "method": "candidate_order_first10",
+    "relevant_count": 6,
+    "ndcg_at_10": 0.4725458388387121
+  },
+  {
+    "user_id": "30A799AABCB83DD03B15",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.15642624200758548
+  },
+  {
+    "user_id": "30A799AABCB83DD03B15",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "30A799AABCB83DD03B15",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "30A799AABCB83DD03B15",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.23463936301137822
+  },
+  {
+    "user_id": "30A799AABCB83DD03B15",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "30A799AABCB83DD03B15",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.2960819109658652
+  },
+  {
+    "user_id": "7E027053E26441DADCD4",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.29127873064148246
+  },
+  {
+    "user_id": "7E027053E26441DADCD4",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.32531670832675136
+  },
+  {
+    "user_id": "7E027053E26441DADCD4",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.625524935148309
+  },
+  {
+    "user_id": "7E027053E26441DADCD4",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.8932547230000344
+  },
+  {
+    "user_id": "7E027053E26441DADCD4",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.5585075862632192
+  },
+  {
+    "user_id": "7E027053E26441DADCD4",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.625524935148309
+  },
+  {
+    "user_id": "88F3089AD0502134B78B",
+    "method": "popularity",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.3507942974028176
+  },
+  {
+    "user_id": "88F3089AD0502134B78B",
+    "method": "cbf",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.3335840124774403
+  },
+  {
+    "user_id": "88F3089AD0502134B78B",
+    "method": "latest_buy",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.4968460141484392
+  },
+  {
+    "user_id": "88F3089AD0502134B78B",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.4637282884073714
+  },
+  {
+    "user_id": "88F3089AD0502134B78B",
+    "method": "llmrank",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.45555739486886926
+  },
+  {
+    "user_id": "88F3089AD0502134B78B",
+    "method": "candidate_order_first10",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.4968460141484392
+  },
+  {
+    "user_id": "83E33DEBD25B19BD6D3E",
+    "method": "popularity",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.07311683844390995
+  },
+  {
+    "user_id": "83E33DEBD25B19BD6D3E",
+    "method": "cbf",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "83E33DEBD25B19BD6D3E",
+    "method": "latest_buy",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.42735694567591054
+  },
+  {
+    "user_id": "83E33DEBD25B19BD6D3E",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.45920859271393394
+  },
+  {
+    "user_id": "83E33DEBD25B19BD6D3E",
+    "method": "llmrank",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.42735694567591054
+  },
+  {
+    "user_id": "83E33DEBD25B19BD6D3E",
+    "method": "candidate_order_first10",
+    "relevant_count": 8,
+    "ndcg_at_10": 0.42735694567591054
+  },
+  {
+    "user_id": "780320522FCDA22A8C44",
+    "method": "popularity",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "780320522FCDA22A8C44",
+    "method": "cbf",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "780320522FCDA22A8C44",
+    "method": "latest_buy",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "780320522FCDA22A8C44",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "780320522FCDA22A8C44",
+    "method": "llmrank",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "780320522FCDA22A8C44",
+    "method": "candidate_order_first10",
+    "relevant_count": 4,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "BE391670E7BA00FE21A0",
+    "method": "popularity",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.13886244387355454
+  },
+  {
+    "user_id": "BE391670E7BA00FE21A0",
+    "method": "cbf",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "BE391670E7BA00FE21A0",
+    "method": "latest_buy",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.31488013066763093
+  },
+  {
+    "user_id": "BE391670E7BA00FE21A0",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.30523488393970116
+  },
+  {
+    "user_id": "BE391670E7BA00FE21A0",
+    "method": "llmrank",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.31488013066763093
+  },
+  {
+    "user_id": "BE391670E7BA00FE21A0",
+    "method": "candidate_order_first10",
+    "relevant_count": 10,
+    "ndcg_at_10": 0.31488013066763093
+  },
+  {
+    "user_id": "5FB45736E31AD73E74A2",
+    "method": "popularity",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.36680070555131283
+  },
+  {
+    "user_id": "5FB45736E31AD73E74A2",
+    "method": "cbf",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "5FB45736E31AD73E74A2",
+    "method": "latest_buy",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.363525819896446
+  },
+  {
+    "user_id": "5FB45736E31AD73E74A2",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.29727159644205703
+  },
+  {
+    "user_id": "5FB45736E31AD73E74A2",
+    "method": "llmrank",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.363525819896446
+  },
+  {
+    "user_id": "5FB45736E31AD73E74A2",
+    "method": "candidate_order_first10",
+    "relevant_count": 11,
+    "ndcg_at_10": 0.363525819896446
+  },
+  {
+    "user_id": "5AC6FDF21A8C59510EB5",
+    "method": "popularity",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.1480409554829326
+  },
+  {
+    "user_id": "5AC6FDF21A8C59510EB5",
+    "method": "cbf",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.0
+  },
+  {
+    "user_id": "5AC6FDF21A8C59510EB5",
+    "method": "latest_buy",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.9060254355346823
+  },
+  {
+    "user_id": "5AC6FDF21A8C59510EB5",
+    "method": "latest_buy_or_sell",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.9469024295259745
+  },
+  {
+    "user_id": "5AC6FDF21A8C59510EB5",
+    "method": "llmrank",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.9060254355346823
+  },
+  {
+    "user_id": "5AC6FDF21A8C59510EB5",
+    "method": "candidate_order_first10",
+    "relevant_count": 3,
+    "ndcg_at_10": 0.9060254355346823
+  }
+]
