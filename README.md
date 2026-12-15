@@ -1,6 +1,6 @@
 # FAR-Trans GSB Final — LLM reranker over a Latest-buy candidate pool
 
-Bui Duc Trung and Alekasandr Ivanov · LLM4Rec (GSB), final project, December 2026.
+Bui Duc Trung and Aleksandr Ivanov · LLM4Rec (GSB), final project, December 2026.
 
 **Question.** Given a strong recency candidate pool, does a zero-shot LLM reranker improve on the
 pool's own original order, and how much of its ranking follows the order in which candidates are presented?
