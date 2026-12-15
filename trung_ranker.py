@@ -31,16 +31,44 @@ def latest_pool(context, events, pop, n):
     return pool, len(prefix)
 
 
+TIME_KEYS = ('recent_buy_events_oldest_to_newest', 'most_recent_buy', 'chronology_note')
+TIME_SENTENCE = ('Recent Buy events are chronological, with the most recent explicitly identified; '
+                 'repeated Buy events are retained and repeat purchases are allowed. ')
+
+
+def drop_history_time():
+    original_payload, original_build = ranker.prompt_payload, ranker.build_prompt
+
+    def payload(*a, **k):
+        p = original_payload(*a, **k)
+        for key in TIME_KEYS:
+            p.pop(key, None)
+        return p
+
+    def build(*a, **k):
+        text = original_build(*a, **k)
+        assert TIME_SENTENCE in text
+        return text.replace(TIME_SENTENCE, 'Repeat purchases are allowed. ')
+
+    ranker.prompt_payload, ranker.build_prompt = payload, build
+
+
 def main(argv=None):
     parser = data_adapter.arguments('LLMRank over a Latest-buy candidate pool')
     parser.add_argument('--pool', choices=['cbf', 'latest'], default='latest')
     parser.add_argument('--shuffle-seed', type=int)
     parser.add_argument('--history-events', type=int, default=15)
     parser.add_argument('--prepare-only', action='store_true')
+    parser.add_argument('--drop-history-time', action='store_true',
+                        help='History ablation: remove dated Buy events, the most recent Buy and the '
+                             'chronology note from the prompt; keep profile, per-asset buy counts and '
+                             'the candidate list (and its order) unchanged')
     args = parser.parse_args(argv)
+    if args.drop_history_time:
+        drop_history_time()
     bundle = data_adapter.load(args)
     starter, assets, history, truth, contexts, baseline, events, pop, manifest = bundle
-    stats = {'pool': args.pool, 'history_prefix_sizes': [], 'control_equals_latest_buy': 0}
+    stats = {'drop_history_time': args.drop_history_time, 'pool': args.pool, 'history_prefix_sizes': [], 'control_equals_latest_buy': 0}
     if args.pool == 'latest':
         for uid in manifest['users']:
             pool, n_hist = latest_pool(contexts[uid], events.get(uid, ()), pop,

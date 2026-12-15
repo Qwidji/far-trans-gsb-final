@@ -1,0 +1,7 @@
+main llm-ctrl all users (-0.0216, -0.0316, -0.0122)
+shuffle-llm all users (-0.0437, -0.0583, -0.0294)
+shuffle fallbacks 128 Counter({'ValueError: Prompt exceeds the fixed con': 79, 'ValueError: Duplicate ISINs': 26, 'ValueError: ISIN outside candidate set': 23})
+valid A 319 valid B 305 both 280
+ common: llm-ctrl (-0.0257, -0.0399, -0.0124)  shuf-ctrl (-0.0923, -0.1145, -0.07)  shuf-llm (-0.0667, -0.0859, -0.0476)
+dev users 200 pool recall 0.839 oracle@10 in pool 0.8971 latest_buy 0.5053 RF same pool 0.4682 over50 past 6
+official users 433 pool recall 0.838 oracle@10 in pool 0.891 latest_buy 0.5017 RF same pool 0.4752 over50 past 19
