@@ -1,0 +1,7 @@
+{
+  "review_access_url": "https://paperreview.ai/review",
+  "token": "G5TnbbnqbNu8zUpR0d0PiLsHhF1rBzdDiON4pIKDKmk",
+  "pdf_uploaded_for_new_review_sha256": "0a74937bc9cec704b42a9b63feb28e2728e9867e6b0a546d456f03e44012094f",
+  "status": "New review token supplied by author; completion status not independently checked.",
+  "subsequent_manuscript_revision": "Statistical procedure, matched valid/fallback comparison, and conclusion clarified after token issuance; not resubmitted."
+}

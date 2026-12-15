@@ -6,7 +6,7 @@ title: "Does a Zero-Shot LLM Reranker Improve a Strong Recency Ranking? Evidence
 
 **Repository:** https://github.com/Qwidji/far-trans-gsb-final · **Experiment commit:** `6acea22`
 
-**AI review (PaperReview.ai, no target venue):** token `BO2m5mo58UMgdCGS2MKnpd899BqfKtctpabtPVKCBCM`
+**AI review (PaperReview.ai, no target venue):** [View review](https://paperreview.ai/review), token `G5TnbbnqbNu8zUpR0d0PiLsHhF1rBzdDiON4pIKDKmk`
 
 ## Abstract
 
@@ -134,6 +134,14 @@ the per-asset buy counts (listed by ISIN) and the candidates. Asset metadata tim
 scores below Latest buy on both sets. The submitted score is reproduced by the course evaluator
 (`runs/official_latest50/evaluator_output.json`, predictions sha256 `63737ced…`).
 
+**Statistical procedure.** For the main comparison we resample the 433 paired user-level
+LLM-minus-control differences with replacement, using 10,000 bootstrap samples and NumPy
+`default_rng(42)`. The 2.5th and 97.5th percentiles give a 95% interval of
+[-0.0317, -0.0119] around the observed mean difference of -0.0216. The interval excludes zero:
+the tested pipeline performs worse than Latest buy under this protocol. This interval measures
+variation across users, not uncertainty across models, prompts or time periods. The exact
+calculation is in `analysis/review_diagnostics.py`.
+
 **Choice on development data.** Both LLM variants were below the control on the development set; we
 submit the better one (50 candidates). Part of its advantage over the 20-candidate variant is mechanical:
 with 50 candidates more prompts overflow (36 vs 4 of 200). Total fallbacks, including invalid
@@ -147,6 +155,21 @@ improve, 132 get worse and 93 tie. The model rarely keeps the control's set of t
 on average 8.1 of its 10 picks are assets the user has bought before, averaged over these 319 valid
 outputs. It mostly reshuffles the user's own
 history rather than bringing in new assets.
+
+**Separate pipeline quality from valid-output ranking.** The primary score evaluates the
+complete system, including fallback. The matched valid-output comparison below uses exactly the
+same users for both methods; invalid responses are never silently excluded from the primary score.
+
+| Matched cohort | Users | Latest buy | LLM pipeline | Mean difference |
+|---|---:|---:|---:|---:|
+| All official users (primary) | 433 | 0.5017 | 0.4801 | -0.0216 |
+| Valid LLM outputs only (diagnostic) | 319 | 0.5202 | 0.4909 | -0.0293 |
+| Fallback users only (diagnostic) | 114 | 0.4501 | 0.4501 | +0.0000 |
+
+Fallback preserves the control result, so the overall change equals
+(319/433) times the valid-output change. It masks part of the reranking loss; it does not explain
+away that loss. The valid cohort is selected by successful generation and excludes long histories,
+so its result must not be generalized to all users.
 
 ### 4.3 Candidate order versus dated history
 
@@ -251,13 +274,20 @@ Qwen3-1.7B lowered nDCG@10 from 0.5017 to 0.4801 on the official benchmark, even
 reordering of the same pool would reach 0.891. The model mostly reshuffles the user's own history and
 hurts most where the recency list is already good or the history is short. It can read recency from
 dated events, but leans on the candidate order whenever that order carries recency, and neither source
-lets it improve on the plain recency rule. Natural next steps are a compact prompt that fits every user
+lets it improve on the plain recency rule. Thus the answer to our research question is negative
+for this model and protocol: a strong initial ranking is not improved by zero-shot reranking,
+and the observed ordering sensitivity makes an uncontrolled reranking gain difficult to interpret.
+Natural next steps are a compact prompt that fits every user
 into the context and order-robust prompting that aggregates several permutations (Tang et al., 2024).
 
 ## Reproducibility
 
 Code, the development user list, all run outputs (predictions, per-user scores, manifests, every prompt
-and raw response) and the exact commands are in the repository README. Commit `6acea22`.
+and raw response) and the exact generation commands are in the repository README. Experiment commit `6acea22`.
+For independent verification without inference, run `python analysis/reproduce.py --data-dir DATA`
+and then `python analysis/review_diagnostics.py --data-dir DATA` from the archive root, where
+`DATA` is the directory containing the original CSV files. The latter reproduces the main
+bootstrap interval and the valid-output diagnostics from saved per-user outcomes.
 
 ## References
 

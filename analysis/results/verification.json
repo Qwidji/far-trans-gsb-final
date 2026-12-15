@@ -1,0 +1,208 @@
+{
+  "dev_latest20": {
+    "users": 200,
+    "eligible_assets": 767,
+    "errors": {
+      "ValueError: ISIN outside candidate set": 17,
+      "ValueError: Duplicate ISINs": 14,
+      "ValueError: Prompt exceeds the fixed context budget; reduce candidate/history count": 4
+    },
+    "mean_ndcg": {
+      "candidate_order_first10": 0.5052729152348386,
+      "cbf": 0.18940387330640135,
+      "latest_buy": 0.5052729152348386,
+      "latest_buy_or_sell": 0.4794948729018064,
+      "llmrank": 0.47355237316304644,
+      "popularity": 0.26942135293761976
+    },
+    "first10_pick_share": 0.7527272727272727,
+    "median_pick_position": 6.5,
+    "mean_generation_seconds": 1.7069246684871195,
+    "generation_total_seconds": 332.8503103549883,
+    "candidate_recall": 0.6728808428952909
+  },
+  "dev_latest_shuffle_42": {
+    "users": 200,
+    "eligible_assets": 767,
+    "errors": {
+      "ValueError: ISIN outside candidate set": 9,
+      "ValueError: Duplicate ISINs": 13,
+      "ValueError: Prompt exceeds the fixed context budget; reduce candidate/history count": 36
+    },
+    "mean_ndcg": {
+      "candidate_order_first10": 0.5052729152348386,
+      "cbf": 0.18940387330640135,
+      "latest_buy": 0.5052729152348386,
+      "latest_buy_or_sell": 0.4794948729018064,
+      "llmrank": 0.4211188089498964,
+      "popularity": 0.26942135293761976
+    },
+    "first10_pick_share": 0.20704225352112676,
+    "median_pick_position": 22.0,
+    "mean_generation_seconds": 1.979067872344099,
+    "generation_total_seconds": 322.58806319208816,
+    "candidate_recall": 0.8393666260502277
+  },
+  "dev_latest_shuffle_none": {
+    "users": 200,
+    "eligible_assets": 767,
+    "errors": {
+      "ValueError: Prompt exceeds the fixed context budget; reduce candidate/history count": 36,
+      "ValueError: Duplicate ISINs": 13,
+      "ValueError: ISIN outside candidate set": 9
+    },
+    "mean_ndcg": {
+      "candidate_order_first10": 0.5052729152348386,
+      "cbf": 0.18940387330640135,
+      "latest_buy": 0.5052729152348386,
+      "latest_buy_or_sell": 0.4794948729018064,
+      "llmrank": 0.4851857735829037,
+      "popularity": 0.26942135293761976
+    },
+    "first10_pick_share": 0.7323943661971831,
+    "median_pick_position": 6.0,
+    "mean_generation_seconds": 1.9716035958402363,
+    "generation_total_seconds": 321.3713861219585,
+    "candidate_recall": 0.8393666260502277
+  },
+  "official_latest50": {
+    "users": 433,
+    "eligible_assets": 785,
+    "errors": {
+      "ValueError: Prompt exceeds the fixed context budget; reduce candidate/history count": 79,
+      "ValueError: Duplicate ISINs": 28,
+      "ValueError: ISIN outside candidate set": 7
+    },
+    "mean_ndcg": {
+      "candidate_order_first10": 0.5017324973355878,
+      "cbf": 0.19189156453440587,
+      "latest_buy": 0.5017324973355878,
+      "latest_buy_or_sell": 0.4875304836369749,
+      "llmrank": 0.48013159388944915,
+      "popularity": 0.21638089490466908
+    },
+    "first10_pick_share": 0.69717868338558,
+    "median_pick_position": 7.0,
+    "mean_generation_seconds": 1.9836023305342678,
+    "generation_total_seconds": 698.2280203480623,
+    "candidate_recall": 0.8379326539134654
+  },
+  "official_latest50_notime": {
+    "users": 433,
+    "eligible_assets": 785,
+    "errors": {
+      "ValueError: Duplicate ISINs": 19,
+      "ValueError: Prompt exceeds the fixed context budget; reduce candidate/history count": 52,
+      "ValueError: ISIN outside candidate set": 13
+    },
+    "mean_ndcg": {
+      "candidate_order_first10": 0.5017324973355878,
+      "cbf": 0.19189156453440587,
+      "latest_buy": 0.5017324973355878,
+      "latest_buy_or_sell": 0.4875304836369749,
+      "llmrank": 0.46977283935642306,
+      "popularity": 0.21638089490466908
+    },
+    "first10_pick_share": 0.7240687679083094,
+    "median_pick_position": 7.0,
+    "mean_generation_seconds": 1.936836393500124,
+    "generation_total_seconds": 734.060993136547,
+    "candidate_recall": 0.8379326539134654
+  },
+  "official_latest50_notime_shuffle42": {
+    "users": 433,
+    "eligible_assets": 785,
+    "errors": {
+      "ValueError: ISIN outside candidate set": 22,
+      "ValueError: Prompt exceeds the fixed context budget; reduce candidate/history count": 52,
+      "ValueError: Duplicate ISINs": 6
+    },
+    "mean_ndcg": {
+      "candidate_order_first10": 0.5017324973355878,
+      "cbf": 0.19189156453440587,
+      "latest_buy": 0.5017324973355878,
+      "latest_buy_or_sell": 0.4875304836369749,
+      "llmrank": 0.3652210898832168,
+      "popularity": 0.21638089490466908
+    },
+    "first10_pick_share": 0.2515580736543909,
+    "median_pick_position": 21.0,
+    "mean_generation_seconds": 1.9371474741060855,
+    "generation_total_seconds": 734.1788926862064,
+    "candidate_recall": 0.8379326539134654
+  },
+  "official_latest50_shuffle1": {
+    "users": 433,
+    "eligible_assets": 785,
+    "errors": {
+      "ValueError: ISIN outside candidate set": 17,
+      "ValueError: Prompt exceeds the fixed context budget; reduce candidate/history count": 79,
+      "ValueError: Duplicate ISINs": 27
+    },
+    "mean_ndcg": {
+      "candidate_order_first10": 0.5017324973355878,
+      "cbf": 0.19189156453440587,
+      "latest_buy": 0.5017324973355878,
+      "latest_buy_or_sell": 0.4875304836369749,
+      "llmrank": 0.43500282236894733,
+      "popularity": 0.21638089490466908
+    },
+    "first10_pick_share": 0.16225806451612904,
+    "median_pick_position": 28.0,
+    "mean_generation_seconds": 1.987609510755812,
+    "generation_total_seconds": 699.6385477860458,
+    "candidate_recall": 0.8379326539134654
+  },
+  "official_latest50_shuffle2": {
+    "users": 433,
+    "eligible_assets": 785,
+    "errors": {
+      "ValueError: ISIN outside candidate set": 18,
+      "ValueError: Prompt exceeds the fixed context budget; reduce candidate/history count": 79,
+      "ValueError: Duplicate ISINs": 23,
+      "ValueError: No JSON array found": 1
+    },
+    "mean_ndcg": {
+      "candidate_order_first10": 0.5017324973355878,
+      "cbf": 0.19189156453440587,
+      "latest_buy": 0.5017324973355878,
+      "latest_buy_or_sell": 0.4875304836369749,
+      "llmrank": 0.41413931303728047,
+      "popularity": 0.21638089490466908
+    },
+    "first10_pick_share": 0.30256410256410254,
+    "median_pick_position": 17.0,
+    "mean_generation_seconds": 2.0016820202181407,
+    "generation_total_seconds": 704.5920711167855,
+    "candidate_recall": 0.8379326539134654
+  },
+  "official_latest50_shuffle42": {
+    "users": 433,
+    "eligible_assets": 785,
+    "errors": {
+      "ValueError: Prompt exceeds the fixed context budget; reduce candidate/history count": 79,
+      "ValueError: ISIN outside candidate set": 23,
+      "ValueError: Duplicate ISINs": 26
+    },
+    "mean_ndcg": {
+      "candidate_order_first10": 0.5017324973355878,
+      "cbf": 0.19189156453440587,
+      "latest_buy": 0.5017324973355878,
+      "latest_buy_or_sell": 0.4875304836369749,
+      "llmrank": 0.4364468099990392,
+      "popularity": 0.21638089490466908
+    },
+    "first10_pick_share": 0.1822950819672131,
+    "median_pick_position": 24.0,
+    "mean_generation_seconds": 1.9821801839426287,
+    "generation_total_seconds": 697.7274247478053,
+    "candidate_recall": 0.8379326539134654
+  },
+  "paired_shuffle": {
+    "valid_in_both": 280,
+    "original_mean": 0.49762439372859857,
+    "shuffled_mean": 0.4309588603408156,
+    "mean_difference": -0.06666553338778317
+  },
+  "verification": "All saved per-user scores, means, source hashes, candidate pools, response outputs and fallback lists matched."
+}

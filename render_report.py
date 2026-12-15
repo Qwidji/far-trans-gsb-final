@@ -19,7 +19,7 @@ def main():
     text-align:left;vertical-align:top;} thead {display:table-header-group;} tr {break-inside:avoid;}
     code {font-family:Consolas,monospace;font-size:8.6pt;overflow-wrap:anywhere;}
     a {color:inherit;text-decoration:none;} ul {margin:4pt 0;padding-left:17pt;}
-    li {margin-bottom:3pt;}'''
+    li {margin-bottom:3pt;} body > p:nth-of-type(-n+3) {text-align:left;}'''
     # Keep the manuscript title visible, as in the retained PDF.
     page='<!doctype html><html><head><meta charset="utf-8"><title>'+html.escape(title)+'</title><style>'+style+'</style></head><body><h1>'+html.escape(title)+'</h1>'+rendered+'</body></html>'
     temp=Path(tempfile.mkdtemp(prefix='far-report-'))
