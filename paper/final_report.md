@@ -4,7 +4,7 @@ title: "Does a Zero-Shot LLM Reranker Improve a Strong Recency Ranking? Evidence
 
 **Authors:** Bui Duc Trung, Aleksandr Ivanov · **Course:** LLM4Rec (GSB), final project, December 2026
 
-**Repository:** https://github.com/Qwidji/far-trans-gsb-final · **Experiment commit:** `e7ca239`
+**Repository:** https://github.com/Qwidji/far-trans-gsb-final · **Experiment commit:** `6acea22`
 
 **AI review (PaperReview.ai, no target venue):** token `BO2m5mo58UMgdCGS2MKnpd899BqfKtctpabtPVKCBCM`
 
@@ -254,7 +254,7 @@ into the context and order-robust prompting that aggregates several permutations
 ## Reproducibility
 
 Code, the development user list, all run outputs (predictions, per-user scores, manifests, every prompt
-and raw response) and the exact commands are in the repository README. Commit `e7ca239`.
+and raw response) and the exact commands are in the repository README. Commit `6acea22`.
 
 ## References
 
