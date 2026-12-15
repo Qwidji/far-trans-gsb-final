@@ -59,6 +59,7 @@ From this repository root, use Python 3.12:
 python -m pip install -r analysis/requirements.txt
 python -m unittest discover -s analysis -p 'test_*.py'
 python analysis/reproduce.py --data-dir /absolute/path/to/FAR-Trans
+python analysis/review_diagnostics.py --data-dir /absolute/path/to/FAR-Trans
 python analysis/build_report.py
 ```
 
@@ -96,6 +97,19 @@ powershell -File analysis/export_report.ps1
 
 The optional `paper/ai_review.json` supplies the completed PaperReview link when
 the manuscript is rebuilt. The link is a review record, not an experimental input.
+
+## Revisions following external review
+
+The completed review token and access page are recorded in `paper/ai_review.json`
+and the final manuscript. `paper/review_response.md` maps substantive comments to
+changes and identifies follow-up experiments that were not run. The review applies
+to the earlier seven-page PDF; its SHA-256 is retained in the review record.
+
+`analysis/review_diagnostics.py` reproduces the added oracle ceiling, the four-group
+shuffle decomposition, partial top-ten agreement, repeat/new relevance components
+and a descriptive user-bootstrap interval. It uses the unchanged saved outputs;
+no generation or model selection is performed. New CSV/JSON diagnostics are saved
+under `analysis/results`. The final revised PDF contains eight pages.
 
 ## Original inference environment
 

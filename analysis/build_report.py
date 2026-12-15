@@ -12,7 +12,7 @@ def build():
     out=ROOT/'analysis/results';v=json.loads((out/'verification.json').read_text());groups=pd.read_csv(out/'subgroups.csv')
     orig=v['official_latest50'];shuffle=v['official_latest50_shuffle42'];paired=v['paired_shuffle']
     review_file=ROOT/'paper/ai_review.json';review=json.loads(review_file.read_text()) if review_file.exists() else {}
-    review_line=('AI review: '+review['url']) if review.get('url') else ''
+    review_line=('\n\nAI review: '+review['url']+'\n\nReview token: '+review.get('token','')) if review.get('url') else ''
     pages=[]
     pages.append(f'''# Does a Zero-Shot LLM Reranker Improve a Strong Recency Ranking? Evidence from FAR-Trans
 
@@ -156,6 +156,36 @@ The final submitted predictions contain 4,330 rows: ten unique eligible ISINs fo
 
 [6] Qwen Team. 2025. Qwen3 model documentation and Qwen3-1.7B model card. https://huggingface.co/Qwen/Qwen3-1.7B.
 ''')
+    diagnostics=json.loads((out/'review_diagnostics.json').read_text())
+    decomposition=pd.read_csv(out/'shuffle_decomposition.csv').set_index('group')
+    labels={'valid_to_valid':'Valid / valid','valid_to_fallback':'Valid / fallback',
+            'fallback_to_valid':'Fallback / valid','fallback_to_fallback':'Fallback / fallback'}
+    table='\n'.join('| '+labels[name]+' | '+str(int(decomposition.loc[name,'n']))+' | '+f'{decomposition.loc[name,"mean_delta"]:+.6f}'+' | '+f'{decomposition.loc[name,"weighted_delta"]:+.6f}'+' |' for name in labels)
+    pages.insert(6,f'''### 9.1 Additional diagnostics following external review
+
+The primary estimand is the paired change in mean nDCG of the implemented LLM-plus-fallback system on the fixed course cohort. A fallback user contributes exactly zero to the LLM-minus-control difference. Consequently, (319/433) times the valid-output mean change of -0.029320 equals the all-user change of -0.021601. Failures attenuate the observed degradation; they do not directly produce that negative difference.
+
+An oracle orders all retrieved positives before nonpositives, using the same ideal-DCG denominator as the scorer. Its mean nDCG@10 is {diagnostics['oracle_ndcg']:.6f}. Latest buy is {diagnostics['control_gap']:.6f} below this ceiling and the LLM is {diagnostics['llm_gap']:.6f} below it. There is substantial attainable ranking headroom despite high candidate recall; this negative result is not explained by retrieval alone. The oracle uses labels only as an evaluation diagnostic, never for recommendations.
+
+| Status, original / shuffle | n | Mean shuffle delta | Weighted contribution |
+|---|---:|---:|---:|
+{table}
+
+Table 3. Shuffle minus original LLM score. Weighted contribution is n/433 times the group mean; contributions sum to -0.043685. The common-valid group drives the loss, while the two changing-status groups largely offset each other.
+
+Mean top-ten overlap, defined as intersection size divided by ten, is {diagnostics['all_user_overlap10']:.4f} over all users and {diagnostics['both_valid_overlap10']:.4f} over the 280 common-valid users. Mean agreement on the relative order of all unordered pairs of shared items is {diagnostics['all_user_shared_pair_agreement']:.4f} and {diagnostics['both_valid_shared_pair_agreement']:.4f}, respectively. Omitted items are excluded from this order statistic rather than assigned a fabricated rank; lists sharing fewer than two items would be omitted from its average. The 89 double-fallback users have identical lists and inflate system-level agreement. These measures describe one permutation, not stability across seeds.
+
+Using the same total-relevance ideal denominator for both components, Latest buy nDCG is 0.494264 from repeat-purchase hits plus 0.007469 from new-asset hits; the LLM gives 0.474729 plus 0.005403. Most degradation comes from repeats, although both components decline. A paired user bootstrap (10,000 resamples, seed 42) gives a 95% percentile interval [{diagnostics['paired_bootstrap_95'][0]:.6f}, {diagnostics['paired_bootstrap_95'][1]:.6f}] for the primary change. This post-review descriptive interval concerns cohort composition, not new periods, permutations or all investors.
+
+Public artifacts contain stable pseudonymous investor IDs, detailed histories and profile fields from the CC BY 4.0 source release. The source's anonymization and license do not establish that distinctive histories cannot be linked. No formal re-identification assessment is claimed. Further releases should minimize profile fields and map example IDs where possible, while preserving a controlled mapping for score audits. No additional raw profiles are released by these diagnostics.''')
+    pages=[re.sub(r'\bofficial\b(?! course)','official course',page) for page in pages]
+    pages=[page.replace('Official, 433','Official course, 433').replace('Official system scores','Official course system scores') for page in pages]
+    pages[2]=pages[2].replace('rather than a verified checkpoint digest.',
+        'rather than a verified checkpoint digest. Exact score reproduction from archived outputs is therefore distinct from fresh inference reproducibility; the latter remains limited by the unresolved checkpoint identity.')
+    pages[0]=pages[0].replace('The result supports a narrow conclusion:',
+        'The primary estimand is implemented-system performance on this fixed cohort. The result supports a narrow conclusion:')
+    pages[5]=pages[5].replace('No significance test or general superiority claim is made.',
+        'A post-review paired bootstrap is reported in Section 9.1; no temporal robustness or general superiority claim is made.')
     # Generate a compact, reproducible figure from measured scores.
     import matplotlib;matplotlib.use('Agg')
     import matplotlib.pyplot as plt

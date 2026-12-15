@@ -1,0 +1,15 @@
+{
+  "oracle_ndcg": 0.8909903013510074,
+  "control_gap": 0.3892578040154196,
+  "llm_gap": 0.4108587074615583,
+  "all_user_overlap10": 0.7471131639722863,
+  "both_valid_overlap10": 0.6882142857142857,
+  "all_user_shared_pair_agreement": 0.7877888519748986,
+  "both_valid_shared_pair_agreement": 0.7291744893895431,
+  "paired_bootstrap_95": [
+    -0.03173095868002022,
+    -0.011934552373401085
+  ],
+  "valid_mean_delta": -0.02932034856482139,
+  "valid_weight": 0.7367205542725174
+}
